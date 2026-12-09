@@ -1,19 +1,19 @@
 {
- "checked_at": "2026-12-09T23:56:22+09:00",
+ "checked_at": "2026-12-10T00:01:22+09:00",
  "sources": {
   "금융투자협회": {
    "ok": true,
    "fetched": 0,
    "matched": 0,
-   "at": "2026-12-09T23:56:22+09:00",
+   "at": "2026-12-10T00:01:22+09:00",
    "sec": 2.1
   },
   "청년일경험포털": {
    "ok": true,
-   "fetched": 222,
-   "matched": 6,
-   "at": "2026-12-09T23:56:22+09:00",
-   "sec": 5.3
+   "fetched": 165,
+   "matched": 2,
+   "at": "2026-12-10T00:01:22+09:00",
+   "sec": 5.1
   }
  },
  "items": [
@@ -40,58 +40,6 @@
    "deadline": "2026-12-17",
    "uid": "청년일경험포털:PG0031137202612040005",
    "category": "기타 금융사",
-   "board": "",
-   "closed": false
-  },
-  {
-   "source": "청년일경험포털",
-   "source_id": "PG0031168202611180001",
-   "title": "[국취연계형] (도안회계법인) 미래내일 일경험(제로인턴) 17기 - 경영사무",
-   "url": "https://yw.work24.go.kr/d/a/prgmDtl/feTDtQyMNw",
-   "company": "도안회계법인",
-   "posted_at": "2026-12-04",
-   "deadline": "2026-12-09",
-   "uid": "청년일경험포털:PG0031168202611180001",
-   "category": "기타 금융사",
-   "board": "",
-   "closed": false
-  },
-  {
-   "source": "청년일경험포털",
-   "source_id": "PG0031235202611190001",
-   "title": "[(사)보험개발원 자동차기술연구소] 2026년 청년일경험 프로그램_경영·사무(연수기획)",
-   "url": "https://yw.work24.go.kr/d/a/prgmDtl/xiDht0qgZG",
-   "company": "(사)보험개발원 자동차기술연구소",
-   "posted_at": "2026-11-30",
-   "deadline": "2026-12-09",
-   "uid": "청년일경험포털:PG0031235202611190001",
-   "category": "공기업",
-   "board": "",
-   "closed": false
-  },
-  {
-   "source": "청년일경험포털",
-   "source_id": "PG0031235202611190002",
-   "title": "[(사)보험개발원 자동차기술연구소] 2026년 청년일경험 프로그램_경영·사무(시험연구)",
-   "url": "https://yw.work24.go.kr/d/a/prgmDtl/xiDhuODsfX",
-   "company": "(사)보험개발원 자동차기술연구소",
-   "posted_at": "2026-11-30",
-   "deadline": "2026-12-09",
-   "uid": "청년일경험포털:PG0031235202611190002",
-   "category": "공기업",
-   "board": "",
-   "closed": false
-  },
-  {
-   "source": "청년일경험포털",
-   "source_id": "PG0031235202611190003",
-   "title": "[(사)보험개발원 자동차기술연구소] 2026년 청년일경험 프로그램_경영·사무(기술연구)",
-   "url": "https://yw.work24.go.kr/d/a/prgmDtl/xiDhvE5kdw",
-   "company": "(사)보험개발원 자동차기술연구소",
-   "posted_at": "2026-11-30",
-   "deadline": "2026-12-09",
-   "uid": "청년일경험포털:PG0031235202611190003",
-   "category": "공기업",
    "board": "",
    "closed": false
   }
