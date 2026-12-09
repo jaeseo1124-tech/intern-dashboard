@@ -35,6 +35,8 @@
   .tab.on { background: var(--ink); border-color: var(--ink); color: #fff; font-weight: 600; }
   .tab.on .n { color: rgba(255,255,255,.7); }
 
+  .sources-line { margin: 24px 0 0; font-size: 14px; color: var(--muted); }
+  .sources-line + .tabs { padding-top: 12px; }
   .count { color: var(--muted); font-size: 13px; padding-bottom: 8px; }
 
   /* 공고 카드 */
@@ -95,6 +97,7 @@
 </header>
 
 <main class="wrap">
+  <p class="sources-line">금융투자협회, 한국벤처캐피탈협회, KKB, 아이컨 커리어, 링커리어, 청년일경험포털, 독취사 연동</p>
   <nav class="tabs" id="tabs" role="tablist" aria-label="업종"></nav>
   <div class="count" id="count"></div>
   <div class="list" id="list"></div>
@@ -132,6 +135,60 @@ function fmtTime(iso) {
   if (!iso) return "";
   const d = new Date(iso);
   return `${d.getMonth() + 1}/${d.getDate()} ${String(d.getHours()).padStart(2, "0")}:${String(d.getMinutes()).padStart(2, "0")}`;
+}
+// 제목 앞부분을 "[회사명] ..."으로 통일: 제목 맨 앞의 회사 표기([회사], 회사명, (주)회사명)를 떼고 [회사명]을 붙임
+const CORP = /\(주\)|㈜|\(유\)|주식회사|\(재\)/.source;
+const normCo = (t) => String(t || "").replace(new RegExp(CORP, "g"), "").replace(/[\s·.,\-_]/g, "").toLowerCase();
+// 회사명이 아닌 흔한 낱말(수집기의 추측이 틀린 경우)은 회사로 보지 않음
+const GENERIC = /^(재무|회계|세무|법무|인사|총무|경영|기획|마케팅|영업|리서치|research|project|프로젝트|대학생|청년|서울|부산|글로벌|global|ai|it|ra|sr|rm|ib|pe|vc|모집|채용|공고|안내|급구|긴급|신규|단기|장기|주니어|시니어|하반기|상반기|동계|하계)$/i;
+// 제목 맨 앞의 말머리 중 지워도 되는 것 (긴급·마감·인턴 등)
+const TAG = /^(긴급|급구|마감|모집\s*완료|채용\s*완료|인턴|인턴십|인턴\/ra|ra|국취연계형|훈련연계형|채용연계형|체험형|공고|채용|추천|단독|new)(\/.*)?$/i;
+function companyOf(j) {
+  const co = (j.company || "").replace(/(에서|에서는|에서도)$/, "").trim();
+  return co && !GENERIC.test(co) ? co : "";
+}
+// 수집기가 회사를 못 찾은 제목: "[긴급/PwC] …" 의 PwC, "(긴급) BCG …" 의 BCG 처럼 말머리 뒤 첫 낱말을 회사로 봄
+function guessCompany(t) {
+  for (;;) {
+    const m = t.match(/^(?:\[([^\]]+)\]|\(([^)]+)\))\s*/);
+    if (!m) break;
+    const parts = (m[1] || m[2]).split("/").map((p) => p.trim());
+    const rest = parts.filter((p) => !TAG.test(p));
+    if (rest.length === 1 && !GENERIC.test(rest[0]) && rest[0].length >= 2) return rest[0];
+    if (rest.length) return "";
+    t = t.slice(m[0].length);
+  }
+  const first = (t.split(/\s+/)[0] || "").replace(/[,.:|]+$/, "");
+  return /^[A-Za-z&]{2,}$/.test(first) && first === first.toUpperCase() && !GENERIC.test(first) ? first : "";
+}
+function displayTitle(j) {
+  let t = (j.title || "").trim().replace(/^[\s★☆◆◇■□●○▶▷※*#\-]+/, "");
+  let co = companyOf(j);
+  if (!co) co = guessCompany(t);
+  if (!co) return t;
+  const nc = normCo(co);
+  let name = co, matched = false;
+  // 맨 앞의 [ ] / ( ) / 【 】 말머리를 차례로 보며 회사명이나 단순 말머리면 지움
+  for (;;) {
+    const m = t.match(/^(?:\[([^\]]+)\]|【([^】]+)】|<([^>]+)>|\(([^)]+)\))\s*/);
+    if (!m) break;
+    const raw = (m[1] || m[2] || m[3] || m[4]).trim();
+    const inner = normCo(raw);
+    const contains = inner && (inner.includes(nc) || nc.includes(inner));
+    const alias = !contains && !matched && inner.length >= 3 && inner.slice(0, 2) === nc.slice(0, 2);   // 줄임말 (점촌농협 ↔ 점촌농업협동조합)
+    if (contains || alias) {
+      if (contains && !raw.includes("/")) name = raw.replace(new RegExp(CORP, "g"), "").trim() || co;   // 원문 표기 유지 (예: 국민연금공단 대구지역본부)
+      matched = true;
+      t = t.slice(m[0].length);
+    } else if (TAG.test(raw) || raw.split("/").every((p) => TAG.test(p.trim()) || normCo(p) === nc)) {
+      t = t.slice(m[0].length);
+    } else break;
+  }
+  // 말머리 없이 회사명으로 시작하면 그 부분을 지움 (예: "KB증권 액티브영업본부…", "㈜에스더블유인베스트먼트 …")
+  const chars = [...co.replace(new RegExp(CORP, "g"), "").replace(/\s+/g, "")]
+    .map((c) => c.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join(String.raw`\s*`);
+  t = t.replace(new RegExp(String.raw`^(?:${CORP})?\s*${chars}\s*(?:${CORP})?(?:에서)?\s*(?:[-–:·|/]\s*)?`, "i"), "");
+  return `[${name}] ${t.trim()}`;
 }
 function postedLabel(j) {
   const p = (j.posted_at || "").slice(0, 10);
@@ -172,10 +229,9 @@ function card(j) {
   return `<article class="card${isClosed(j) ? " closed" : ""}">
     <div class="meta">
       <span class="cat">${esc(LABEL(j.category))}</span>
-      ${j.company ? `<span class="company">${esc(j.company)}</span>` : ""}
       ${isNew(j) ? `<span class="newb">NEW</span>` : ""}
     </div>
-    <a class="title" href="${esc(j.url)}" target="_blank" rel="noopener">${esc(j.title)}</a>
+    <a class="title" href="${esc(j.url)}" target="_blank" rel="noopener">${esc(displayTitle(j))}</a>
     <div class="src">${esc(j.source)}${j.board ? " · " + esc(j.board) : ""} · ${esc(postedLabel(j))}${also ? ` · 다른 곳에도: ${also}` : ""}</div>
     <div class="side">
       <span class="${dcls}">${esc(dtxt)}</span>

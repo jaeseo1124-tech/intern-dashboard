@@ -122,11 +122,21 @@ def deadline_from_title(title: str, ref: datetime | None = None) -> str:
 _CORP_WORD = re.compile(r"\(주\)|㈜|주식회사|\(유\)|\(사\)|\(재\)")
 
 
+# 제목 첫 단어가 회사명이 아닌 흔한 낱말이면 회사로 보지 않음
+_GENERIC_FIRST = re.compile(
+    r"재무|회계|세무|법무|인사|총무|경영|기획|마케팅|영업|리서치|research|project|프로젝트|대학생|청년|서울|부산|글로벌|global|"
+    r"ai|it|ra|sr|rm|ib|pe|vc|모집|채용|공고|안내|급구|긴급|신규|단기|장기|주니어|시니어|하반기|상반기|동계|하계",
+    re.I)
+
+
 def company_from_first_word(title: str) -> str:
     """'씨제이인베스트먼트 투자본부 인턴' → '씨제이인베스트먼트' (말머리 없는 제목용)."""
     t = _BRACKET.sub("", title).strip() if _BRACKET.match(title) else title.strip()
     first = t.split(" ")[0] if t else ""
     first = _CORP_WORD.sub("", first).strip("[]()<>【】_-·,")
+    first = re.sub(r"(에서|에서는|에서도)$", "", first)
+    if _GENERIC_FIRST.fullmatch(first):
+        return ""
     if len(first) < 2 or _TAG_WORDS.search(first) or re.fullmatch(r"\d{2,4}년?|20\d\d", first):
         return ""
     return first
