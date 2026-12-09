@@ -612,6 +612,13 @@
      "board": "컨설팅/VC/PE 인턴 하이포",
      "url": "https://cafe.naver.com/ca-fe/cafes/18633550/articles/70753",
      "seen": "2026-12-09T16:11:40+09:00"
+    },
+    {
+     "uid": "아이컨 커리어:18633550-70827",
+     "source": "아이컨 커리어",
+     "board": "컨설팅/VC/PE 인턴 하이포",
+     "url": "https://cafe.naver.com/ca-fe/cafes/18633550/articles/70827",
+     "seen": "2026-12-09T19:13:03+09:00"
     }
    ]
   },
@@ -1017,7 +1024,15 @@
    "board": "[공고] 인턴",
    "closed": false,
    "first_seen": "2026-12-09T16:11:40+09:00",
-   "also": []
+   "also": [
+    {
+     "uid": "링커리어:367821",
+     "source": "링커리어",
+     "board": "",
+     "url": "https://linkareer.com/activity/367821",
+     "seen": "2026-12-09T19:13:03+09:00"
+    }
+   ]
   },
   {
    "source": "독취사",
