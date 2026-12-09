@@ -49,6 +49,7 @@
   .cat { font-weight: 700; letter-spacing: .02em; }
   .company { color: var(--text); }
   .newb { color: var(--primary); font-weight: 700; font-size: 12px; letter-spacing: .02em; }
+  .title .co { font-weight: 700; }
   .title { font-size: 17px; line-height: 1.45; font-weight: 500; color: var(--ink); text-decoration: none; grid-column: 1; overflow-wrap: anywhere; }
   .title::after { content: ""; position: absolute; inset: 0; }   /* 카드 어디를 눌러도 공고로 이동 */
   .card:hover .title { color: var(--primary); }
@@ -165,7 +166,7 @@ function displayTitle(j) {
   let t = (j.title || "").trim().replace(/^[\s★☆◆◇■□●○▶▷※*#\-]+/, "");
   let co = companyOf(j);
   if (!co) co = guessCompany(t);
-  if (!co) return t;
+  if (!co) return { co: "", rest: t };
   const nc = normCo(co);
   let name = co, matched = false;
   // 맨 앞의 [ ] / ( ) / 【 】 말머리를 차례로 보며 회사명이나 단순 말머리면 지움
@@ -188,7 +189,11 @@ function displayTitle(j) {
   const chars = [...co.replace(new RegExp(CORP, "g"), "").replace(/\s+/g, "")]
     .map((c) => c.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join(String.raw`\s*`);
   t = t.replace(new RegExp(String.raw`^(?:${CORP})?\s*${chars}\s*(?:${CORP})?(?:에서)?\s*(?:[-–:·|/]\s*)?`, "i"), "");
-  return `[${name}] ${t.trim()}`;
+  return { co: name, rest: t.trim() };
+}
+function titleHTML(j) {
+  const { co, rest } = displayTitle(j);
+  return co ? `<b class="co">[${esc(co)}]</b> ${esc(rest)}` : esc(rest);
 }
 function postedLabel(j) {
   const p = (j.posted_at || "").slice(0, 10);
@@ -231,7 +236,7 @@ function card(j) {
       <span class="cat">${esc(LABEL(j.category))}</span>
       ${isNew(j) ? `<span class="newb">NEW</span>` : ""}
     </div>
-    <a class="title" href="${esc(j.url)}" target="_blank" rel="noopener">${esc(displayTitle(j))}</a>
+    <a class="title" href="${esc(j.url)}" target="_blank" rel="noopener">${titleHTML(j)}</a>
     <div class="src">${esc(j.source)}${j.board ? " · " + esc(j.board) : ""} · ${esc(postedLabel(j))}${also ? ` · 다른 곳에도: ${also}` : ""}</div>
     <div class="side">
       <span class="${dcls}">${esc(dtxt)}</span>
