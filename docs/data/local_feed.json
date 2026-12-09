@@ -1,152 +1,22 @@
 {
- "checked_at": "2026-12-09T21:56:22+09:00",
+ "checked_at": "2026-12-09T22:21:22+09:00",
  "sources": {
   "금융투자협회": {
    "ok": true,
-   "fetched": 10,
-   "matched": 10,
-   "at": "2026-12-09T21:56:22+09:00",
-   "sec": 2.8
+   "fetched": 0,
+   "matched": 0,
+   "at": "2026-12-09T22:21:22+09:00",
+   "sec": 2.0
   },
   "청년일경험포털": {
    "ok": true,
    "fetched": 222,
    "matched": 6,
-   "at": "2026-12-09T21:56:22+09:00",
-   "sec": 5.9
+   "at": "2026-12-09T22:21:22+09:00",
+   "sec": 5.3
   }
  },
  "items": [
-  {
-   "source": "금융투자협회",
-   "source_id": "43134",
-   "title": "[카디안자산운용] 주식운용본부 인턴 채용 (2027년 상반기)",
-   "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43134",
-   "company": "카디안자산운용",
-   "posted_at": "2026-11-13",
-   "deadline": "",
-   "uid": "금융투자협회:43134",
-   "category": "운용사",
-   "board": "",
-   "closed": false
-  },
-  {
-   "source": "금융투자협회",
-   "source_id": "43160",
-   "title": "[KB자산운용] 글로벌대체투자본부 인턴 채용 (~11/22)",
-   "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43160",
-   "company": "KB자산운용",
-   "posted_at": "2026-11-16",
-   "deadline": "2026-11-22",
-   "uid": "금융투자협회:43160",
-   "category": "운용사",
-   "board": "",
-   "closed": false
-  },
-  {
-   "source": "금융투자협회",
-   "source_id": "43167",
-   "title": "[한국자산평가][대체2] 신입(인턴)직원 채용 공고",
-   "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43167",
-   "company": "한국자산평가",
-   "posted_at": "2026-11-16",
-   "deadline": "",
-   "uid": "금융투자협회:43167",
-   "category": "기타 금융사",
-   "board": "",
-   "closed": false
-  },
-  {
-   "source": "금융투자협회",
-   "source_id": "43180",
-   "title": "[한국투자증권] 리서치본부 인턴 모집 (자산배분/ETF RA)",
-   "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43180",
-   "company": "한국투자증권",
-   "posted_at": "2026-11-17",
-   "deadline": "",
-   "uid": "금융투자협회:43180",
-   "category": "증권사",
-   "board": "",
-   "closed": false
-  },
-  {
-   "source": "금융투자협회",
-   "source_id": "43189",
-   "title": "[인턴십] 컴플라이언스(체험형)",
-   "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43189",
-   "company": "카카오페이증권",
-   "posted_at": "2026-11-18",
-   "deadline": "",
-   "uid": "금융투자협회:43189",
-   "category": "증권사",
-   "board": "",
-   "closed": false
-  },
-  {
-   "source": "금융투자협회",
-   "source_id": "43228",
-   "title": "[하나자산운용] 채권운용본부 채권운용2팀 인턴 채용 (육휴대체인력)",
-   "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43228",
-   "company": "하나자산운용",
-   "posted_at": "2026-11-20",
-   "deadline": "",
-   "uid": "금융투자협회:43228",
-   "category": "운용사",
-   "board": "",
-   "closed": false
-  },
-  {
-   "source": "금융투자협회",
-   "source_id": "43249",
-   "title": "[로버스트자산운용] 글로벌매크로운용팀 인턴 채용(~12/09까지)",
-   "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43249",
-   "company": "로버스트자산운용",
-   "posted_at": "2026-11-23",
-   "deadline": "2026-12-09",
-   "uid": "금융투자협회:43249",
-   "category": "운용사",
-   "board": "",
-   "closed": false
-  },
-  {
-   "source": "금융투자협회",
-   "source_id": "43277",
-   "title": "[블랙보드자산운용] 운용지원본부 체험형 인턴 채용_채용완료",
-   "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43277",
-   "company": "블랙보드자산운용",
-   "posted_at": "2026-11-24",
-   "deadline": "",
-   "uid": "금융투자협회:43277",
-   "category": "운용사",
-   "board": "",
-   "closed": true
-  },
-  {
-   "source": "금융투자협회",
-   "source_id": "43283",
-   "title": "[브레인자산운용] 운용부문 체험형 인턴 채용 (마감)",
-   "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43283",
-   "company": "브레인자산운용",
-   "posted_at": "2026-11-25",
-   "deadline": "",
-   "uid": "금융투자협회:43283",
-   "category": "운용사",
-   "board": "",
-   "closed": true
-  },
-  {
-   "source": "금융투자협회",
-   "source_id": "43284",
-   "title": "[케이와이프라이빗에쿼티] 운용팀 체험형 인턴 채용",
-   "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43284",
-   "company": "케이와이프라이빗에쿼티",
-   "posted_at": "2026-11-25",
-   "deadline": "",
-   "uid": "금융투자협회:43284",
-   "category": "PE/VC",
-   "board": "",
-   "closed": false
-  },
   {
    "source": "청년일경험포털",
    "source_id": "PG0020397202612090001",
