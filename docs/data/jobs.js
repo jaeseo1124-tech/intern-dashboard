@@ -619,6 +619,13 @@ window.JOBS_DATA = {
      "board": "컨설팅/VC/PE 인턴 하이포",
      "url": "https://cafe.naver.com/ca-fe/cafes/18633550/articles/70827",
      "seen": "2026-12-09T19:13:03+09:00"
+    },
+    {
+     "uid": "아이컨 커리어:18633550-70828",
+     "source": "아이컨 커리어",
+     "board": "컨설팅/VC/PE 인턴 하이포",
+     "url": "https://cafe.naver.com/ca-fe/cafes/18633550/articles/70828",
+     "seen": "2026-12-09T19:22:51+09:00"
     }
    ]
   },
