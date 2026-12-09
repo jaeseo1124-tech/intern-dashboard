@@ -30,6 +30,10 @@
   .tabs { display: flex; gap: 8px; flex-wrap: wrap; padding: 24px 0 16px; }
   .tab { border: 1px solid var(--line-strong); border-radius: 0; background: var(--canvas); color: var(--text); font-size: 15px; font-weight: 400;
     padding: 10px 18px; cursor: pointer; white-space: nowrap; }
+  .tab { position: relative; }
+  /* 업종 버튼 오른쪽 위 NEW: 아직 안 읽은 새 공고가 있을 때만 */
+  .tab .tnew { position: absolute; top: -7px; right: -5px; background: var(--canvas); color: var(--error);
+    font-size: 10px; line-height: 12px; font-weight: 800; letter-spacing: .03em; padding: 0 3px; pointer-events: none; }
   .tab .n { margin-left: 6px; font-size: 13px; color: var(--hint); font-variant-numeric: tabular-nums; }
   .tab:hover { border-color: var(--ink); color: var(--ink); }
   .tab.on { background: var(--ink); border-color: var(--ink); color: #fff; font-weight: 600; }
@@ -92,12 +96,26 @@
 </main>
 
 <script src="data/jobs.js"></script>
+<script src="data/demo.js"></script>
 <script>
 const CATS = ["전체", "증권사", "운용사", "PE/VC", "은행", "공기업", "컨설팅", "기타 금융사"];
 const LABEL = (c) => (c === "기타 금융사" ? "기타" : c);
 const NEW_HOURS = 24;
 const state = { cat: "전체", q: "", source: "", sort: "new", showClosed: false };
-let DATA = window.JOBS_DATA || { jobs: [] };
+// 가상 공고(data/demo.js)가 있으면 맨 앞에 붙임
+const withDemo = (d) => ({ ...d, jobs: [...(window.DEMO_JOBS || []), ...(d.jobs || [])] });
+let DATA = withDemo(window.JOBS_DATA || { jobs: [] });
+// 읽은 공고 기록 (이 브라우저에만 저장)
+const READ_KEY = "intern-board-read";
+let READ = new Set();
+try { READ = new Set(JSON.parse(localStorage.getItem(READ_KEY) || "[]")); } catch (e) {}
+function markRead(uid) {
+  if (!uid || READ.has(uid)) return;
+  READ.add(uid);
+  const live = new Set(DATA.jobs.map((j) => j.uid));
+  try { localStorage.setItem(READ_KEY, JSON.stringify([...READ].filter((u) => live.has(u)))); } catch (e) {}
+  render();
+}
 
 const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -108,7 +126,7 @@ function dday(deadline) {
   return Math.round((new Date(deadline + "T00:00:00") - today()) / 86400000);
 }
 function isClosed(j) { const n = dday(j.deadline); return j.closed || (n !== null && n < 0); }
-function isNew(j) { return (Date.now() - new Date(j.first_seen)) / 3600000 < NEW_HOURS && !j._backfill; }
+function isNew(j) { return (Date.now() - new Date(j.first_seen)) / 3600000 < NEW_HOURS && !j._backfill && !READ.has(j.uid); }
 function fmtTime(iso) {
   if (!iso) return "";
   const d = new Date(iso);
@@ -197,7 +215,8 @@ function renderTabs() {
   $("tabs").innerHTML = CATS.map((c) => {
     const n = c === "전체" ? visible.length : visible.filter((j) => j.category === c).length;
     const on = state.cat === c;
-    return `<button class="tab${on ? " on" : ""}" role="tab" aria-selected="${on}" data-cat="${esc(c)}">${esc(LABEL(c))}<span class="n">${n}</span></button>`;
+    const fresh = visible.some((j) => (c === "전체" || j.category === c) && isNew(j));
+    return `<button class="tab${on ? " on" : ""}" role="tab" aria-selected="${on}" data-cat="${esc(c)}">${esc(LABEL(c))}<span class="n">${n}</span>${fresh ? `<span class="tnew">NEW</span>` : ""}</button>`;
   }).join("");
 }
 
@@ -208,7 +227,7 @@ function card(j) {
   else if (n !== null) { dtxt = n === 0 ? "D-day" : `D-${n}`; dcls = "dday" + (n <= 3 ? " soon" : ""); }
   const also = (j.also || []).map((a) =>
     `<a href="${esc(a.url)}" target="_blank" rel="noopener">${esc(a.source)}${a.board && a.source === j.source ? " " + esc(a.board) : ""}</a>`).join(", ");
-  return `<article class="card${isClosed(j) ? " closed" : ""}">
+  return `<article class="card${isClosed(j) ? " closed" : ""}" data-uid="${esc(j.uid)}">
     <div class="meta">
       <span class="cat">${esc(LABEL(j.category))}</span>
       ${isNew(j) ? `<span class="newb">NEW</span>` : ""}
@@ -247,11 +266,15 @@ function loadScript(src) {
 }
 async function reload() {
   await loadScript("data/jobs.js");
-  DATA = window.JOBS_DATA || DATA;
+  DATA = withDemo(window.JOBS_DATA || DATA);
   markBackfill();
   render();
 }
 
+// 공고를 열면(카드나 링크 클릭) 읽은 것으로 표시 → NEW 사라짐
+const onOpen = (e) => { if (e.type === "auxclick" && e.button !== 1) return; const a = e.target.closest("a"); const c = e.target.closest(".card"); if (a && c) markRead(c.dataset.uid); };
+$("list").addEventListener("click", onOpen);
+$("list").addEventListener("auxclick", onOpen);
 $("tabs").addEventListener("click", (e) => { const b = e.target.closest(".tab"); if (b) { state.cat = b.dataset.cat; render(); } });
 markBackfill();
 render();
