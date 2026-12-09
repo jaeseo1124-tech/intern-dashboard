@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>금융권·컨설팅 인턴 공고 모아보기</title>
+<title>금융권 인턴 공고</title>
 <meta name="description" content="금융권·컨설팅 인턴 공고를 여러 사이트에서 5분마다 모아 중복 없이 보여 줍니다.">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
@@ -25,38 +25,16 @@
 
   /* 머리 (위에 고정) */
   header { background: var(--canvas); border-bottom: 1px solid var(--line); position: sticky; top: 0; z-index: 5; }
-  .top { display: flex; align-items: baseline; gap: 16px; padding: 20px 0 12px; flex-wrap: wrap; }
+  .top { padding: 18px 0; }
   h1 { font-size: 22px; line-height: 28px; font-weight: 500; margin: 0; letter-spacing: -.01em; }
-  .updated { color: var(--status-blue); font-size: 13px; }
-  .updated .bad { color: var(--error); }
-  .tabs { display: flex; gap: 0; overflow-x: auto; scrollbar-width: none; }
-  .tabs::-webkit-scrollbar { display: none; }
-  .tab { border: 0; background: none; color: var(--muted); font-size: 15px; font-weight: 400; padding: 10px 14px 12px;
-    cursor: pointer; white-space: nowrap; border-bottom: 2px solid transparent; margin-bottom: -1px; }
-  .tab:first-child { padding-left: 0; }
-  .tab .n { margin-left: 4px; font-size: 13px; color: var(--hint); font-variant-numeric: tabular-nums; }
-  .tab:hover { color: var(--ink); }
-  .tab.on { color: var(--ink); font-weight: 600; border-bottom-color: var(--ink); }
-  .tab.on .n { color: var(--ink); }
+  .tabs { display: flex; gap: 8px; flex-wrap: wrap; padding: 24px 0 16px; }
+  .tab { border: 1px solid var(--line-strong); border-radius: 0; background: var(--canvas); color: var(--text); font-size: 15px; font-weight: 400;
+    padding: 10px 18px; cursor: pointer; white-space: nowrap; }
+  .tab .n { margin-left: 6px; font-size: 13px; color: var(--hint); font-variant-numeric: tabular-nums; }
+  .tab:hover { border-color: var(--ink); color: var(--ink); }
+  .tab.on { background: var(--ink); border-color: var(--ink); color: #fff; font-weight: 600; }
+  .tab.on .n { color: rgba(255,255,255,.7); }
 
-  /* 검색·필터 */
-  .tools { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; padding: 20px 0 12px; }
-  .search { position: relative; flex: 1; min-width: 220px; }
-  .search svg { position: absolute; left: 12px; top: 50%; transform: translateY(-50%); width: 18px; height: 18px; }
-  .search input { width: 100%; border: 1px solid var(--line-strong); border-radius: 0; background: var(--canvas); color: var(--ink);
-    font-size: 15px; padding: 10px 12px 10px 40px; outline: none; }
-  .search input::placeholder { color: var(--hint); }
-  .search input:focus, .select select:focus { border-color: var(--primary); box-shadow: inset 0 0 0 1px var(--primary); }
-  .select { position: relative; }
-  .select select { appearance: none; -webkit-appearance: none; border: 1px solid var(--line-strong); border-radius: 0; background: var(--canvas);
-    color: var(--ink); font-size: 15px; padding: 10px 36px 10px 12px; cursor: pointer; outline: none; }
-  .select::after { content: ""; position: absolute; right: 14px; top: 50%; width: 7px; height: 7px; margin-top: -5px;
-    border-right: 1.5px solid var(--ink); border-bottom: 1.5px solid var(--ink); transform: rotate(45deg); pointer-events: none; }
-  .check { display: inline-flex; align-items: center; gap: 8px; cursor: pointer; font-size: 14px; color: var(--text); padding-left: 4px; }
-  .check input { appearance: none; -webkit-appearance: none; width: 18px; height: 18px; border: 1px solid var(--ink); border-radius: 0; margin: 0;
-    background: var(--canvas); cursor: pointer; display: grid; place-content: center; }
-  .check input:checked { background: var(--ink); }
-  .check input:checked::after { content: ""; width: 9px; height: 5px; border-left: 2px solid #fff; border-bottom: 2px solid #fff; transform: rotate(-45deg) translate(1px, -1px); }
   .count { color: var(--muted); font-size: 13px; padding-bottom: 8px; }
 
   /* 공고 카드 */
@@ -99,10 +77,7 @@
   @media (max-width: 560px) {
     .wrap { padding: 0 16px; }
     h1 { font-size: 19px; }
-    .search { flex-basis: 100%; }
-    .tools .select { flex: 1 1 40%; }
-    .check { flex-basis: 100%; padding: 4px 0 0; }
-    .tools .select select { width: 100%; }
+    .tab { padding: 8px 14px; font-size: 14px; }
     .card { grid-template-columns: 1fr; padding: 14px 16px; }
     .side { grid-row: auto; grid-column: 1; text-align: left; flex-direction: row; gap: 8px; align-items: baseline; justify-content: flex-start; }
     .dday { font-size: 16px; }
@@ -114,26 +89,13 @@
 <header>
   <div class="wrap">
     <div class="top">
-      <h1>금융권·컨설팅 인턴 공고 모아보기</h1>
-      <span class="updated" id="updated"></span>
+      <h1>금융권 인턴 공고</h1>
     </div>
-    <nav class="tabs" id="tabs" role="tablist" aria-label="분야"></nav>
   </div>
 </header>
 
 <main class="wrap">
-  <div class="tools">
-    <label class="search">
-      <span class="sr">회사명이나 제목으로 검색</span>
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg>
-      <input type="search" id="q" placeholder="회사명·직무 검색 (예: 리서치, 한국투자, BCG)" autocomplete="off">
-    </label>
-    <label class="select"><span class="sr">수집처</span><select id="source"><option value="">모든 수집처</option></select></label>
-    <label class="select"><span class="sr">정렬</span>
-      <select id="sort"><option value="new">최신 등록순</option><option value="deadline">마감 임박순</option></select>
-    </label>
-    <label class="check"><input type="checkbox" id="showClosed"> 마감된 공고도 보기</label>
-  </div>
+  <nav class="tabs" id="tabs" role="tablist" aria-label="업종"></nav>
   <div class="count" id="count"></div>
   <div class="list" id="list"></div>
   <details class="status">
@@ -149,7 +111,8 @@
 <script src="data/jobs.js"></script>
 <script src="data/status.js"></script>
 <script>
-const CATS = ["전체", "은행", "증권사", "운용사", "PE/VC", "공기업", "기타 금융사", "컨설팅"];
+const CATS = ["전체", "증권사", "운용사", "PE/VC", "은행", "공기업", "컨설팅", "기타 금융사"];
+const LABEL = (c) => (c === "기타 금융사" ? "기타" : c);
 const NEW_HOURS = 24;
 const state = { cat: "전체", q: "", source: "", sort: "new", showClosed: false };
 let DATA = window.JOBS_DATA || { jobs: [] };
@@ -195,7 +158,7 @@ function renderTabs() {
   $("tabs").innerHTML = CATS.map((c) => {
     const n = c === "전체" ? visible.length : visible.filter((j) => j.category === c).length;
     const on = state.cat === c;
-    return `<button class="tab${on ? " on" : ""}" role="tab" aria-selected="${on}" data-cat="${esc(c)}">${esc(c)}<span class="n">${n}</span></button>`;
+    return `<button class="tab${on ? " on" : ""}" role="tab" aria-selected="${on}" data-cat="${esc(c)}">${esc(LABEL(c))}<span class="n">${n}</span></button>`;
   }).join("");
 }
 
@@ -208,7 +171,7 @@ function card(j) {
     `<a href="${esc(a.url)}" target="_blank" rel="noopener">${esc(a.source)}${a.board && a.source === j.source ? " " + esc(a.board) : ""}</a>`).join(", ");
   return `<article class="card${isClosed(j) ? " closed" : ""}">
     <div class="meta">
-      <span class="cat">${esc(j.category)}</span>
+      <span class="cat">${esc(LABEL(j.category))}</span>
       ${j.company ? `<span class="company">${esc(j.company)}</span>` : ""}
       ${isNew(j) ? `<span class="newb">NEW</span>` : ""}
     </div>
@@ -229,9 +192,6 @@ function render() {
 
   const entries = Object.entries(STATUS.sources || {});
   const bad = entries.filter(([, s]) => !s.ok);
-  $("updated").innerHTML = (STATUS.updated_at ? `마지막 수집 ${esc(fmtTime(STATUS.updated_at))}` : "아직 수집 전") +
-    (entries.length ? ` · 수집처 ${entries.length}곳 중 ${entries.length - bad.length}곳 정상` : "") +
-    (bad.length ? ` · <span class="bad">확인 필요: ${bad.map(([n]) => esc(n)).join(", ")}</span>` : "");
   $("status").innerHTML = entries.map(([name, s]) => `<tr>
       <td>${esc(name)}${s.via === "local" ? "<br><small>내 컴퓨터에서 수집</small>" : ""}</td>
       <td class="${s.ok ? "ok" : "ng"}">${s.ok ? "정상" : "확인 필요"}${!s.ok && s.error ? `<br><small>${esc(s.error)}</small>` : ""}</td>
@@ -239,9 +199,6 @@ function render() {
       <td class="num">${s.matched ?? "–"}${s.new ? ` <small>(새 ${s.new})</small>` : ""}</td>
       <td class="num hide-sm">${esc(fmtTime(s.at))}</td></tr>`).join("");
 
-  const srcs = new Set(); DATA.jobs.forEach((j) => { srcs.add(j.source); (j.also || []).forEach((a) => srcs.add(a.source)); });
-  const sel = $("source"), cur = sel.value;
-  sel.innerHTML = `<option value="">모든 수집처</option>` + [...srcs].sort().map((s) => `<option${s === cur ? " selected" : ""}>${esc(s)}</option>`).join("");
 }
 
 // 처음 켰을 때 한꺼번에 들어온 공고는 NEW 표시 안 함 (첫 수집 시각과 같은 공고)
@@ -269,10 +226,6 @@ async function reload() {
 }
 
 $("tabs").addEventListener("click", (e) => { const b = e.target.closest(".tab"); if (b) { state.cat = b.dataset.cat; render(); } });
-$("q").addEventListener("input", (e) => { state.q = e.target.value; render(); });
-$("source").addEventListener("change", (e) => { state.source = e.target.value; render(); });
-$("sort").addEventListener("change", (e) => { state.sort = e.target.value; render(); });
-$("showClosed").addEventListener("change", (e) => { state.showClosed = e.target.checked; render(); });
 markBackfill();
 render();
 setInterval(reload, 60 * 1000);
