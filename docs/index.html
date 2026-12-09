@@ -27,20 +27,20 @@
   header { background: var(--canvas); border-bottom: 1px solid var(--line); position: sticky; top: 0; z-index: 5; }
   .top { padding: 18px 0; }
   h1 { font-size: 22px; line-height: 28px; font-weight: 500; margin: 0; letter-spacing: -.01em; }
-  .tabs { display: flex; gap: 8px; flex-wrap: wrap; padding: 24px 0 16px; }
+  .tabs { display: flex; gap: 16px 8px; flex-wrap: wrap; padding: 24px 0 16px; }
   .tab { border: 1px solid var(--line-strong); border-radius: 0; background: var(--canvas); color: var(--text); font-size: 15px; font-weight: 400;
     padding: 10px 18px; cursor: pointer; white-space: nowrap; }
   .tab { position: relative; }
   /* 업종 버튼 오른쪽 위 NEW: 아직 안 읽은 새 공고가 있을 때만 */
-  .tab .tnew { position: absolute; top: -7px; right: -5px; background: var(--canvas); color: var(--error);
-    font-size: 10px; line-height: 12px; font-weight: 800; letter-spacing: .03em; padding: 0 3px; pointer-events: none; }
+  .tab .tnew { position: absolute; bottom: 100%; right: 0; margin-bottom: 2px; color: var(--error);
+    font-size: 10px; line-height: 12px; font-weight: 800; letter-spacing: .03em; pointer-events: none; }
   .tab .n { margin-left: 6px; font-size: 13px; color: var(--hint); font-variant-numeric: tabular-nums; }
   .tab:hover { border-color: var(--ink); color: var(--ink); }
   .tab.on { background: var(--ink); border-color: var(--ink); color: #fff; font-weight: 600; }
   .tab.on .n { color: rgba(255,255,255,.7); }
 
   .sources-line { margin: 24px 0 0; font-size: 14px; color: var(--muted); }
-  .sources-line + .tabs { padding-top: 12px; }
+  .sources-line + .tabs { padding-top: 18px; }
   .count { color: var(--muted); font-size: 13px; padding-bottom: 8px; }
 
   /* 공고 카드 */
