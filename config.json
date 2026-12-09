@@ -2,6 +2,11 @@
   "_설명": "수집 설정. 네이버카페는 카페 주소와 게시판 번호(menu_id)를 적으면 됩니다. need_intern_word=true 이면 제목에 '인턴'이 들어간 글만 가져옵니다. finance_board=true 는 금융 전용, consulting_board=true 는 컨설팅 전용 게시판이라는 표시입니다(분야를 못 정하면 그 분야로 넣음).",
   "keep_days_after_deadline": 7,
   "keep_days_without_deadline": 45,
+  "_local_sources_설명": "해외(GitHub) 서버에서 접속이 막혀 내 컴퓨터가 대신 수집해 올리는 곳",
+  "local_sources": [
+    "금융투자협회",
+    "청년일경험포털"
+  ],
   "cafes": [
     {
       "label": "독취사",

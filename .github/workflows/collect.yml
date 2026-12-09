@@ -1,6 +1,8 @@
 # 5분마다 사이트를 확인해 공고 데이터를 갱신하고, 대시보드를 GitHub Pages 에 올린다.
 # - 공고가 바뀌었을 때만 docs/data/jobs.json(.js) 를 저장소에 커밋 (다음 수집이 이어서 쓰도록)
 # - 수집 상태(status.json/.js)는 커밋하지 않고 웹사이트에만 올림
+# - 해외 접속이 막힌 수집처(config.json 의 local_sources)는 내 컴퓨터가 모아
+#   docs/data/local_feed.json 으로 올려 주고, 여기서 그것을 합친다
 # GitHub 의 예약 실행은 '최소 5분'이며, 사용량이 많을 때는 몇 분씩 늦게 시작될 수 있다.
 name: 공고 수집
 
@@ -14,6 +16,7 @@ on:
       - "collector/**"
       - "docs/index.html"
       - "config.json"
+      - "docs/data/local_feed.json"   # 내 컴퓨터가 수집분을 올리면 바로 반영
       - ".github/workflows/collect.yml"
 
 permissions:
@@ -44,7 +47,7 @@ jobs:
         run: pip install -r requirements.txt
 
       - name: 공고 수집
-        run: python -m collector.run
+        run: python -m collector.run --mode cloud
 
       - name: 바뀐 공고 데이터 저장
         run: |

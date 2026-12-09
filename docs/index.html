@@ -195,7 +195,7 @@ function render() {
   const sel = $("source"), cur = sel.value;
   sel.innerHTML = `<option value="">모든 수집처</option>` + [...srcs].sort().map((s) => `<option${s === cur ? " selected" : ""}>${esc(s)}</option>`).join("");
   $("status").innerHTML = Object.entries(STATUS.sources || {}).map(([name, s]) =>
-    `<tr><td>${esc(name)}</td><td class="${s.ok ? "good" : "bad"}">${s.ok ? "정상" : "실패"}</td>
+    `<tr><td>${esc(name)}${s.via === "local" ? " <small>(내 컴퓨터 수집)</small>" : ""}</td><td class="${s.ok ? "good" : "bad"}">${s.ok ? "정상" : "실패"}</td>
      <td>${s.ok ? `가져옴 ${s.fetched} · 금융권 인턴 ${s.matched} · 새 공고 ${s.new}${s.sec != null ? ` · ${s.sec}초` : ""}` : esc(s.error)}</td><td>${esc(fmtTime(s.at))}</td></tr>`).join("");
 }
 
