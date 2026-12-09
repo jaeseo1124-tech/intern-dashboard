@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>금융권·컨설팅 인턴 공고 모아보기</title>
+<style>
+  :root {
+    --bg: #f6f7f9; --panel: #fff; --ink: #1b1f24; --sub: #5b6470; --line: #e3e6ea;
+    --accent: #1f5eff; --accent-soft: #e8eeff; --new: #e5484d; --warn: #c25e00; --ok: #18794e;
+    --c-sec: #1f5eff; --c-amc: #7c3aed; --c-pevc: #0f8a6c; --c-pub: #c2410c; --c-etc: #64748b; --c-con: #b4237a; --c-bank: #0369a1;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #111418; --panel: #1a1e24; --ink: #e8eaed; --sub: #9aa3ad; --line: #2b313a;
+      --accent: #6d95ff; --accent-soft: #1e2a47; --new: #ff6b6f; --warn: #f0a050; --ok: #4cc38a;
+      --c-sec: #6d95ff; --c-amc: #a78bfa; --c-pevc: #34c9a3; --c-pub: #fb923c; --c-etc: #94a3b8; --c-con: #f472b6; --c-bank: #38bdf8;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink);
+    font: 15px/1.5 -apple-system, "Segoe UI", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif; }
+  header { background: var(--panel); border-bottom: 1px solid var(--line); position: sticky; top: 0; z-index: 5; }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+  .top { display: flex; align-items: baseline; gap: 12px; padding: 16px 0 10px; flex-wrap: wrap; }
+  h1 { font-size: 20px; margin: 0; letter-spacing: -0.3px; }
+  .updated { color: var(--sub); font-size: 13px; }
+  .tabs { display: flex; gap: 6px; overflow-x: auto; padding-bottom: 12px; }
+  .tab { border: 1px solid var(--line); background: var(--panel); color: var(--ink); border-radius: 999px;
+    padding: 6px 14px; font-size: 14px; cursor: pointer; white-space: nowrap; }
+  .tab .n { color: var(--sub); margin-left: 4px; font-variant-numeric: tabular-nums; }
+  .tab.on { background: var(--ink); color: var(--panel); border-color: var(--ink); }
+  .tab.on .n { color: inherit; opacity: .7; }
+  .tools { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; padding: 14px 0; }
+  .tools input[type=search], .tools select { border: 1px solid var(--line); background: var(--panel); color: var(--ink);
+    border-radius: 8px; padding: 8px 10px; font-size: 14px; }
+  .tools input[type=search] { flex: 1; min-width: 200px; }
+  .tools label { font-size: 14px; color: var(--sub); display: flex; gap: 6px; align-items: center; cursor: pointer; }
+  .count { color: var(--sub); font-size: 13px; padding-bottom: 8px; }
+  .list { display: flex; flex-direction: column; gap: 8px; padding-bottom: 40px; }
+  .card { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px;
+    display: grid; grid-template-columns: 1fr auto; gap: 4px 16px; text-decoration: none; color: inherit; }
+  .card:hover { border-color: var(--accent); }
+  .title { color: inherit; text-decoration: none; }
+  .title:hover { color: var(--accent); text-decoration: underline; }
+  .title::after { content: ""; position: absolute; inset: 0; }   /* 카드 어디를 눌러도 공고로 이동 */
+  .card { position: relative; }
+  .src a, .src { position: relative; z-index: 1; }
+  .src a { color: var(--accent); }
+  .card.closed { opacity: .55; }
+  .meta { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; font-size: 13px; color: var(--sub); }
+  .cat { font-weight: 600; font-size: 12px; padding: 1px 8px; border-radius: 4px; color: #fff; }
+  .cat[data-c="증권사"] { background: var(--c-sec); } .cat[data-c="운용사"] { background: var(--c-amc); }
+  .cat[data-c="PE/VC"] { background: var(--c-pevc); } .cat[data-c="공기업"] { background: var(--c-pub); }
+  .cat[data-c="기타 금융사"] { background: var(--c-etc); }
+  .cat[data-c="컨설팅"] { background: var(--c-con); }
+  .cat[data-c="은행"] { background: var(--c-bank); }
+  .company { font-weight: 600; color: var(--ink); }
+  .newb { color: var(--new); font-weight: 700; font-size: 12px; }
+  .title { font-size: 15px; font-weight: 500; grid-column: 1; word-break: keep-all; overflow-wrap: anywhere; }
+  .side { grid-row: 1 / span 3; grid-column: 2; text-align: right; display: flex; flex-direction: column;
+    justify-content: center; gap: 2px; min-width: 84px; }
+  .dday { font-weight: 700; font-variant-numeric: tabular-nums; }
+  .dday.soon { color: var(--warn); } .dday.over { color: var(--sub); font-weight: 500; }
+  .dl { font-size: 12px; color: var(--sub); }
+  .src { font-size: 12px; color: var(--sub); grid-column: 1; }
+  .src b { font-weight: 500; color: var(--ink); }
+  .empty { text-align: center; color: var(--sub); padding: 60px 0; }
+  details.status { font-size: 13px; color: var(--sub); padding: 0 0 30px; }
+  details.status table { border-collapse: collapse; margin-top: 8px; }
+  details.status td { padding: 3px 12px 3px 0; }
+  .bad { color: var(--new); } .good { color: var(--ok); }
+  @media (max-width: 560px) {
+    .card { grid-template-columns: 1fr; }
+    .side { grid-row: auto; grid-column: 1; text-align: left; flex-direction: row; gap: 8px; align-items: baseline; justify-content: flex-start; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="top">
+      <h1>금융권·컨설팅 인턴 공고 모아보기</h1>
+      <span class="updated" id="updated"></span>
+    </div>
+    <nav class="tabs" id="tabs"></nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="tools">
+    <input type="search" id="q" placeholder="회사명·제목 검색 (예: 리서치, 한국투자)">
+    <select id="source"><option value="">모든 수집처</option></select>
+    <select id="sort">
+      <option value="new">최신 등록순</option>
+      <option value="deadline">마감 임박순</option>
+    </select>
+    <label><input type="checkbox" id="showClosed"> 마감된 공고도 보기</label>
+  </div>
+  <div class="count" id="count"></div>
+  <div class="list" id="list"></div>
+  <details class="status">
+    <summary>수집처별 상태</summary>
+    <table id="status"></table>
+  </details>
+</main>
+
+<script src="data/jobs.js"></script>
+<script src="data/status.js"></script>
+<script>
+const CATS = ["전체", "은행", "증권사", "운용사", "PE/VC", "공기업", "기타 금융사", "컨설팅"];
+const NEW_HOURS = 24;
+const state = { cat: "전체", q: "", source: "", sort: "new", showClosed: false };
+let DATA = window.JOBS_DATA || { jobs: [] };
+let STATUS = window.JOBS_STATUS || { sources: {}, updated_at: "" };
+
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+
+function today() { const d = new Date(); d.setHours(0, 0, 0, 0); return d; }
+function dday(deadline) {
+  if (!deadline) return null;
+  const d = new Date(deadline + "T00:00:00");
+  return Math.round((d - today()) / 86400000);
+}
+function isClosed(j) { const n = dday(j.deadline); return j.closed || (n !== null && n < 0); }
+function isNew(j) { return (Date.now() - new Date(j.first_seen)) / 3600000 < NEW_HOURS && !j._backfill; }
+function fmtTime(iso) {
+  if (!iso) return "";
+  const d = new Date(iso);
+  return `${d.getMonth() + 1}/${d.getDate()} ${String(d.getHours()).padStart(2, "0")}:${String(d.getMinutes()).padStart(2, "0")}`;
+}
+function postedLabel(j) {
+  const p = (j.posted_at || "").slice(0, 10);
+  return p ? p.slice(5).replace("-", "/") + " 등록" : fmtTime(j.first_seen) + " 발견";
+}
+
+function filtered() {
+  const q = state.q.trim().toLowerCase();
+  return DATA.jobs.filter((j) => {
+    if (state.cat !== "전체" && j.category !== state.cat) return false;
+    if (!state.showClosed && isClosed(j)) return false;
+    if (state.source && j.source !== state.source && !(j.also || []).some((a) => a.source === state.source)) return false;
+    if (q && !(`${j.company} ${j.title}`.toLowerCase().includes(q))) return false;
+    return true;
+  }).sort((a, b) => {
+    if (state.sort === "deadline") {
+      const da = dday(a.deadline), db = dday(b.deadline);
+      return (da ?? 9999) - (db ?? 9999);
+    }
+    // 처음 발견한 시각이 최근인 것 먼저, 같으면 사이트에 올라온 날짜가 최근인 것 먼저
+    return b.first_seen.localeCompare(a.first_seen) || (b.posted_at || "").localeCompare(a.posted_at || "");
+  });
+}
+
+function renderTabs() {
+  const visible = DATA.jobs.filter((j) => state.showClosed || !isClosed(j));
+  $("tabs").innerHTML = CATS.map((c) => {
+    const n = c === "전체" ? visible.length : visible.filter((j) => j.category === c).length;
+    return `<button class="tab${state.cat === c ? " on" : ""}" data-cat="${esc(c)}">${esc(c)}<span class="n">${n}</span></button>`;
+  }).join("");
+}
+
+function card(j) {
+  const n = dday(j.deadline);
+  let dtxt = "마감일 미표기", dcls = "dday over";
+  if (j.closed) { dtxt = "마감"; }
+  else if (n !== null) {
+    dtxt = n < 0 ? "마감" : n === 0 ? "D-day" : `D-${n}`;
+    dcls = "dday" + (n < 0 ? " over" : n <= 3 ? " soon" : "");
+  }
+  const also = (j.also || []).map((a) => `<a href="${esc(a.url)}" target="_blank" rel="noopener">${esc(a.source)}${a.board && a.source === j.source ? " " + esc(a.board) : ""}</a>`).join(", ");
+  return `<div class="card${isClosed(j) ? " closed" : ""}">
+    <div class="meta">
+      <span class="cat" data-c="${esc(j.category)}">${esc(j.category)}</span>
+      ${j.company ? `<span class="company">${esc(j.company)}</span>` : ""}
+      ${isNew(j) ? `<span class="newb">NEW</span>` : ""}
+    </div>
+    <a class="title" href="${esc(j.url)}" target="_blank" rel="noopener">${esc(j.title)}</a>
+    <div class="src"><b>${esc(j.source)}</b>${j.board ? " · " + esc(j.board) : ""} · ${esc(postedLabel(j))}${also ? ` · 다른 곳에도: ${also}` : ""}</div>
+    <div class="side">
+      <span class="${dcls}">${esc(dtxt)}</span>
+      ${j.deadline ? `<span class="dl">~${esc(j.deadline.slice(5).replace("-", "/"))}</span>` : ""}
+    </div>
+  </div>`;
+}
+
+function render() {
+  renderTabs();
+  const rows = filtered();
+  $("count").textContent = `${rows.length}건`;
+  $("list").innerHTML = rows.length ? rows.map(card).join("") : `<div class="empty">조건에 맞는 공고가 없어요.</div>`;
+  $("updated").textContent = STATUS.updated_at ? `마지막 수집 ${fmtTime(STATUS.updated_at)}` : "아직 수집 전";
+  const srcs = new Set(); DATA.jobs.forEach((j) => { srcs.add(j.source); (j.also || []).forEach((a) => srcs.add(a.source)); });
+  const sel = $("source"), cur = sel.value;
+  sel.innerHTML = `<option value="">모든 수집처</option>` + [...srcs].sort().map((s) => `<option${s === cur ? " selected" : ""}>${esc(s)}</option>`).join("");
+  $("status").innerHTML = Object.entries(STATUS.sources || {}).map(([name, s]) =>
+    `<tr><td>${esc(name)}</td><td class="${s.ok ? "good" : "bad"}">${s.ok ? "정상" : "실패"}</td>
+     <td>${s.ok ? `가져옴 ${s.fetched} · 금융권 인턴 ${s.matched} · 새 공고 ${s.new}${s.sec != null ? ` · ${s.sec}초` : ""}` : esc(s.error)}</td><td>${esc(fmtTime(s.at))}</td></tr>`).join("");
+}
+
+// 처음 켰을 때 한꺼번에 들어온 공고는 NEW 표시 안 함 (첫 수집 시각과 같은 공고)
+function markBackfill() {
+  const first = DATA.jobs.reduce((m, j) => (j.first_seen < m ? j.first_seen : m), "9999");
+  const firstCount = DATA.jobs.filter((j) => j.first_seen === first).length;
+  DATA.jobs.forEach((j) => { j._backfill = firstCount > 20 && j.first_seen === first; });
+}
+
+// 1분마다 데이터 파일을 다시 읽어 새 공고를 반영
+function loadScript(src) {
+  return new Promise((ok) => {
+    const s = document.createElement("script");
+    s.src = src + "?t=" + Date.now();
+    s.onload = s.onerror = () => { s.remove(); ok(); };
+    document.body.appendChild(s);
+  });
+}
+async function reload() {
+  await Promise.all([loadScript("data/jobs.js"), loadScript("data/status.js")]);
+  DATA = window.JOBS_DATA || DATA;
+  STATUS = window.JOBS_STATUS || STATUS;
+  markBackfill();
+  render();
+}
+
+$("tabs").addEventListener("click", (e) => { const b = e.target.closest(".tab"); if (b) { state.cat = b.dataset.cat; render(); } });
+$("q").addEventListener("input", (e) => { state.q = e.target.value; render(); });
+$("source").addEventListener("change", (e) => { state.source = e.target.value; render(); });
+$("sort").addEventListener("change", (e) => { state.sort = e.target.value; render(); });
+$("showClosed").addEventListener("change", (e) => { state.showClosed = e.target.checked; render(); });
+markBackfill();
+render();
+setInterval(reload, 60 * 1000);
+</script>
+</body>
+</html>

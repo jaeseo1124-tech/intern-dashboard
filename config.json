@@ -1,0 +1,56 @@
+{
+  "_설명": "수집 설정. 네이버카페는 카페 주소와 게시판 번호(menu_id)를 적으면 됩니다. need_intern_word=true 이면 제목에 '인턴'이 들어간 글만 가져옵니다. finance_board=true 는 금융 전용, consulting_board=true 는 컨설팅 전용 게시판이라는 표시입니다(분야를 못 정하면 그 분야로 넣음).",
+  "keep_days_after_deadline": 7,
+  "keep_days_without_deadline": 45,
+  "cafes": [
+    {
+      "label": "독취사",
+      "url": "https://cafe.naver.com/dokchi",
+      "boards": [
+        {
+          "menu_id": 133,
+          "name": "[공고] 인턴",
+          "need_intern_word": false
+        },
+        {
+          "menu_id": 5271,
+          "name": "[공고] 금융권",
+          "need_intern_word": true,
+          "finance_board": true
+        },
+        {
+          "menu_id": 179,
+          "name": "[공고] 공기업공사",
+          "need_intern_word": true
+        }
+      ]
+    },
+    {
+      "label": "KKB",
+      "url": "https://cafe.naver.com/kkbjob",
+      "boards": [
+        {
+          "menu_id": 604,
+          "name": "금융권 알바(인턴)",
+          "need_intern_word": false,
+          "finance_board": true
+        }
+      ]
+    },
+    {
+      "label": "아이컨 커리어",
+      "url": "https://cafe.naver.com/iloveconsulting",
+      "boards": [
+        {
+          "menu_id": 143,
+          "name": "컨설팅/VC/PE 인턴",
+          "need_intern_word": false,
+          "consulting_board": true
+        }
+      ]
+    }
+  ],
+  "company_overrides": {
+    "_예시_회사명": "증권사"
+  }
+}

@@ -1,0 +1,7 @@
+logs/
+__pycache__/
+*.pyc
+docs/data/status.json
+docs/data/status.js
+.claude/
+정보.md

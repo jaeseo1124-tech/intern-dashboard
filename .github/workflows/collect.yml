@@ -1,0 +1,69 @@
+# 5분마다 사이트를 확인해 공고 데이터를 갱신하고, 대시보드를 GitHub Pages 에 올린다.
+# - 공고가 바뀌었을 때만 docs/data/jobs.json(.js) 를 저장소에 커밋 (다음 수집이 이어서 쓰도록)
+# - 수집 상태(status.json/.js)는 커밋하지 않고 웹사이트에만 올림
+# GitHub 의 예약 실행은 '최소 5분'이며, 사용량이 많을 때는 몇 분씩 늦게 시작될 수 있다.
+name: 공고 수집
+
+on:
+  schedule:
+    - cron: "*/5 * * * *"
+  workflow_dispatch: {}        # Actions 탭에서 'Run workflow' 로 바로 실행
+  push:
+    branches: [main]
+    paths:                      # 코드·화면·설정을 고치면 바로 반영
+      - "collector/**"
+      - "docs/index.html"
+      - "config.json"
+      - ".github/workflows/collect.yml"
+
+permissions:
+  contents: write   # 공고 데이터 커밋
+  pages: write      # 웹사이트 배포
+  id-token: write
+
+concurrency:
+  group: collect
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: 패키지 설치
+        run: pip install -r requirements.txt
+
+      - name: 공고 수집
+        run: python -m collector.run
+
+      - name: 바뀐 공고 데이터 저장
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/data/jobs.json docs/data/jobs.js
+          if git diff --cached --quiet; then
+            echo "새로 바뀐 공고 없음"
+          else
+            git commit -m "공고 데이터 갱신 $(TZ=Asia/Seoul date '+%m/%d %H:%M')"
+            git pull --rebase --autostash origin main
+            git push origin HEAD:main
+          fi
+
+      - uses: actions/configure-pages@v5
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: docs
+
+      - id: deployment
+        uses: actions/deploy-pages@v4
