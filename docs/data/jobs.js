@@ -1,6 +1,36 @@
 window.JOBS_DATA = {
  "jobs": [
   {
+   "source": "금융투자협회",
+   "source_id": "43476",
+   "title": "[한국투자증권] 리서치본부 인턴 모집 (PM업무)",
+   "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43476",
+   "company": "한국투자증권",
+   "posted_at": "2026-12-10",
+   "deadline": "",
+   "uid": "금융투자협회:43476",
+   "category": "증권사",
+   "board": "",
+   "closed": false,
+   "first_seen": "2026-12-10T10:10:35+09:00",
+   "also": []
+  },
+  {
+   "source": "금융투자협회",
+   "source_id": "43477",
+   "title": "[키움투자자산운용] 투자솔루션본부 상품2팀 인턴 모집",
+   "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43477",
+   "company": "키움투자자산운용",
+   "posted_at": "2026-12-10",
+   "deadline": "",
+   "uid": "금융투자협회:43477",
+   "category": "운용사",
+   "board": "",
+   "closed": false,
+   "first_seen": "2026-12-10T10:10:35+09:00",
+   "also": []
+  },
+  {
    "source": "한국벤처캐피탈협회",
    "source_id": "3447",
    "title": "에스브이인베스트먼트(주) 경영기획부문 투자관리팀 인턴 채용",
