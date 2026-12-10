@@ -1,6 +1,51 @@
 window.JOBS_DATA = {
  "jobs": [
   {
+   "source": "링커리어",
+   "source_id": "370469",
+   "title": "[딜로이트 안진회계법인] 경영자문부문 M&A2 단기 인턴",
+   "url": "https://linkareer.com/activity/370469",
+   "company": "딜로이트 안진회계법인",
+   "posted_at": "",
+   "deadline": "2026-12-31",
+   "uid": "링커리어:370469",
+   "category": "기타 금융사",
+   "board": "",
+   "closed": false,
+   "first_seen": "2026-12-10T19:50:39+09:00",
+   "also": []
+  },
+  {
+   "source": "독취사",
+   "source_id": "16996348-13402024",
+   "title": "[KIDB자금중개] 자금시장본부 Back Office 채용연계형 인턴 채용 (~12/20)",
+   "url": "https://cafe.naver.com/ca-fe/cafes/16996348/articles/13402024",
+   "company": "KIDB자금중개",
+   "posted_at": "2026-12-10T11:57+09:00",
+   "deadline": "2026-12-20",
+   "uid": "독취사:16996348-13402024",
+   "category": "기타 금융사",
+   "board": "[공고] 금융권",
+   "closed": false,
+   "first_seen": "2026-12-10T19:50:39+09:00",
+   "also": []
+  },
+  {
+   "source": "아이컨 커리어",
+   "source_id": "18633550-70832",
+   "title": "[GICG] 프로젝트 참여형 RA 모집 (#491)",
+   "url": "https://cafe.naver.com/ca-fe/cafes/18633550/articles/70832",
+   "company": "GICG",
+   "posted_at": "2026-12-10T13:55+09:00",
+   "deadline": "",
+   "uid": "아이컨 커리어:18633550-70832",
+   "category": "컨설팅",
+   "board": "컨설팅/VC/PE 인턴 하이포",
+   "closed": false,
+   "first_seen": "2026-12-10T19:50:39+09:00",
+   "also": []
+  },
+  {
    "source": "금융투자협회",
    "source_id": "43476",
    "title": "[한국투자증권] 리서치본부 인턴 모집 (PM업무)",
@@ -656,6 +701,13 @@ window.JOBS_DATA = {
      "board": "컨설팅/VC/PE 인턴 하이포",
      "url": "https://cafe.naver.com/ca-fe/cafes/18633550/articles/70828",
      "seen": "2026-12-09T19:22:51+09:00"
+    },
+    {
+     "uid": "아이컨 커리어:18633550-70829",
+     "source": "아이컨 커리어",
+     "board": "컨설팅/VC/PE 인턴 하이포",
+     "url": "https://cafe.naver.com/ca-fe/cafes/18633550/articles/70829",
+     "seen": "2026-12-10T19:50:39+09:00"
     }
    ]
   },
