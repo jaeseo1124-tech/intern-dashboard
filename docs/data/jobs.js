@@ -1,6 +1,21 @@
 window.JOBS_DATA = {
  "jobs": [
   {
+   "source": "링커리어",
+   "source_id": "370573",
+   "title": "[우체국금융개발원] 2027년 1차 공개채용",
+   "url": "https://linkareer.com/activity/370573",
+   "company": "우체국금융개발원",
+   "posted_at": "",
+   "deadline": "2026-12-24",
+   "uid": "링커리어:370573",
+   "category": "공기업",
+   "board": "",
+   "closed": false,
+   "first_seen": "2026-12-10T22:01:50+09:00",
+   "also": []
+  },
+  {
    "source": "금융투자협회",
    "source_id": "43499",
    "title": "KIDB자금중개㈜ 자금시장본부 Back Office 신입(채용 연계형 인턴) 채용공고",
@@ -238,7 +253,7 @@ window.JOBS_DATA = {
    "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43351",
    "company": "코리아에셋투자증권",
    "posted_at": "2026-12-01",
-   "deadline": "",
+   "deadline": "2026-12-11",
    "extra": {
     "hint": "금융"
    },
@@ -247,7 +262,15 @@ window.JOBS_DATA = {
    "board": "",
    "closed": false,
    "first_seen": "2026-12-09T16:11:40+09:00",
-   "also": []
+   "also": [
+    {
+     "uid": "링커리어:370575",
+     "source": "링커리어",
+     "board": "",
+     "url": "https://linkareer.com/activity/370575",
+     "seen": "2026-12-10T22:01:50+09:00"
+    }
+   ]
   },
   {
    "source": "금융투자협회",
