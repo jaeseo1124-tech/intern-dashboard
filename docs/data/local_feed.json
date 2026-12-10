@@ -1,19 +1,17 @@
 {
- "checked_at": "2026-12-10T21:01:21+09:00",
+ "checked_at": "2026-12-10T21:21:21+09:00",
  "sources": {
   "금융투자협회": {
    "ok": true,
    "fetched": 20,
    "matched": 20,
-   "at": "2026-12-10T21:01:21+09:00",
-   "sec": 3.0
+   "at": "2026-12-10T21:21:21+09:00",
+   "sec": 4.2
   },
   "청년일경험포털": {
-   "ok": true,
-   "fetched": 168,
-   "matched": 2,
-   "at": "2026-12-10T21:01:21+09:00",
-   "sec": 4.9
+   "ok": false,
+   "error": "ConnectionError: HTTPSConnectionPool(host='yw.work24.go.kr', port=443): Read timed out.",
+   "at": "2026-12-10T21:21:21+09:00"
   }
  },
  "items": [
