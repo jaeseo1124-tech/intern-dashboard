@@ -1,6 +1,36 @@
 window.JOBS_DATA = {
  "jobs": [
   {
+   "source": "한국벤처캐피탈협회",
+   "source_id": "3451",
+   "title": "이에스인베스터(주) 투자본부( 인턴 ) 채용공고",
+   "url": "https://www.kvca.or.kr/Program/user_board/listbody.html?a_gb=board&a_cd=7&a_item=0&sm=3_2&type=R&po_no=3451",
+   "company": "이에스인베스터",
+   "posted_at": "2026-12-11",
+   "deadline": "",
+   "uid": "한국벤처캐피탈협회:3451",
+   "category": "PE/VC",
+   "board": "",
+   "closed": false,
+   "first_seen": "2026-12-11T15:06:49+09:00",
+   "also": []
+  },
+  {
+   "source": "청년일경험포털",
+   "source_id": "PG0031183202612110001",
+   "title": "[건설근로자공제회 대전지사] 공공행정 일경험 6기",
+   "url": "https://yw.work24.go.kr/d/a/prgmDtl/1GZvVE3TeA",
+   "company": "건설근로자공제회",
+   "posted_at": "2026-12-11",
+   "deadline": "2026-12-17",
+   "uid": "청년일경험포털:PG0031183202612110001",
+   "category": "공기업",
+   "board": "",
+   "closed": false,
+   "first_seen": "2026-12-11T15:06:49+09:00",
+   "also": []
+  },
+  {
    "source": "링커리어",
    "source_id": "370573",
    "title": "[우체국금융개발원] 2027년 1차 공개채용",
