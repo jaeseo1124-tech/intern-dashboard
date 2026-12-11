@@ -1,6 +1,21 @@
 window.JOBS_DATA = {
  "jobs": [
   {
+   "source": "아이컨 커리어",
+   "source_id": "18633550-70839",
+   "title": "[Bain & Company] Team-based ACT 모집 공고 - 12/15 ~ 2027/01/31 (494)",
+   "url": "https://cafe.naver.com/ca-fe/cafes/18633550/articles/70839",
+   "company": "Bain & Company",
+   "posted_at": "2026-12-11T18:23+09:00",
+   "deadline": "",
+   "uid": "아이컨 커리어:18633550-70839",
+   "category": "컨설팅",
+   "board": "컨설팅/VC/PE 인턴 하이포",
+   "closed": false,
+   "first_seen": "2026-12-12T05:32:02+09:00",
+   "also": []
+  },
+  {
    "source": "한국벤처캐피탈협회",
    "source_id": "3451",
    "title": "이에스인베스터(주) 투자본부( 인턴 ) 채용공고",
@@ -1247,33 +1262,6 @@ window.JOBS_DATA = {
   },
   {
    "source": "독취사",
-   "source_id": "16996348-13389145",
-   "title": "[카카오뱅크] AI 프로덕트 디자이너 (채용연계형 인턴) (~12/04)",
-   "url": "https://cafe.naver.com/ca-fe/cafes/16996348/articles/13389145",
-   "company": "카카오뱅크",
-   "posted_at": "2026-11-20T13:32+09:00",
-   "deadline": "2026-12-04",
-   "extra": {
-    "board": "[공고] 인턴",
-    "need_intern_word": false
-   },
-   "uid": "독취사:16996348-13389145",
-   "category": "은행",
-   "board": "[공고] 인턴",
-   "closed": false,
-   "first_seen": "2026-12-09T16:11:40+09:00",
-   "also": [
-    {
-     "uid": "독취사:16996348-13389146",
-     "source": "독취사",
-     "board": "[공고] 금융권",
-     "url": "https://cafe.naver.com/ca-fe/cafes/16996348/articles/13389146",
-     "seen": "2026-12-09T16:11:40+09:00"
-    }
-   ]
-  },
-  {
-   "source": "독취사",
    "source_id": "16996348-13396766",
    "title": "[한국ESG기준원] 책임투자팀 인턴 공개 채용 (~12/15)",
    "url": "https://cafe.naver.com/ca-fe/cafes/16996348/articles/13396766",
@@ -1354,26 +1342,6 @@ window.JOBS_DATA = {
   },
   {
    "source": "KKB",
-   "source_id": "15279069-655988",
-   "title": "[BNK투자증권] 리서치센터 인턴 모집 (~12/4 18:00)",
-   "url": "https://cafe.naver.com/ca-fe/cafes/15279069/articles/655988",
-   "company": "BNK투자증권",
-   "posted_at": "2026-12-02T09:29+09:00",
-   "deadline": "2026-12-04",
-   "extra": {
-    "board": "금융권 알바(인턴)",
-    "need_intern_word": false,
-    "hint": "금융"
-   },
-   "uid": "KKB:15279069-655988",
-   "category": "증권사",
-   "board": "금융권 알바(인턴)",
-   "closed": false,
-   "first_seen": "2026-12-09T16:11:40+09:00",
-   "also": []
-  },
-  {
-   "source": "KKB",
    "source_id": "15279069-655887",
    "title": "[미래에셋증권] RP운용팀 Assistant(아르바이트) 채용",
    "url": "https://cafe.naver.com/ca-fe/cafes/15279069/articles/655887",
@@ -1406,26 +1374,6 @@ window.JOBS_DATA = {
     "hint": "금융"
    },
    "uid": "KKB:15279069-655886",
-   "category": "기타 금융사",
-   "board": "금융권 알바(인턴)",
-   "closed": false,
-   "first_seen": "2026-12-09T16:11:40+09:00",
-   "also": []
-  },
-  {
-   "source": "KKB",
-   "source_id": "15279069-655724",
-   "title": "이효석아카데미에서 리서치팀 인턴을 모집합니다! (~12/4)",
-   "url": "https://cafe.naver.com/ca-fe/cafes/15279069/articles/655724",
-   "company": "이효석아카데미에서",
-   "posted_at": "2026-11-27T18:56+09:00",
-   "deadline": "2026-12-04",
-   "extra": {
-    "board": "금융권 알바(인턴)",
-    "need_intern_word": false,
-    "hint": "금융"
-   },
-   "uid": "KKB:15279069-655724",
    "category": "기타 금융사",
    "board": "금융권 알바(인턴)",
    "closed": false,
@@ -1469,46 +1417,6 @@ window.JOBS_DATA = {
    "category": "PE/VC",
    "board": "금융권 알바(인턴)",
    "closed": true,
-   "first_seen": "2026-12-09T16:11:40+09:00",
-   "also": []
-  },
-  {
-   "source": "KKB",
-   "source_id": "15279069-655474",
-   "title": "[한국투자신탁운용] 디지털전략본부 파트타이머 채용공고(~12/4)",
-   "url": "https://cafe.naver.com/ca-fe/cafes/15279069/articles/655474",
-   "company": "한국투자신탁운용",
-   "posted_at": "2026-11-24T17:00+09:00",
-   "deadline": "2026-12-04",
-   "extra": {
-    "board": "금융권 알바(인턴)",
-    "need_intern_word": false,
-    "hint": "금융"
-   },
-   "uid": "KKB:15279069-655474",
-   "category": "운용사",
-   "board": "금융권 알바(인턴)",
-   "closed": false,
-   "first_seen": "2026-12-09T16:11:40+09:00",
-   "also": []
-  },
-  {
-   "source": "KKB",
-   "source_id": "15279069-655419",
-   "title": "[한국투자신탁운용]글로벌주식운용부(퀀트인력) 파트타이머 채용공고(~12/4)",
-   "url": "https://cafe.naver.com/ca-fe/cafes/15279069/articles/655419",
-   "company": "한국투자신탁운용",
-   "posted_at": "2026-11-24T09:50+09:00",
-   "deadline": "2026-12-04",
-   "extra": {
-    "board": "금융권 알바(인턴)",
-    "need_intern_word": false,
-    "hint": "금융"
-   },
-   "uid": "KKB:15279069-655419",
-   "category": "운용사",
-   "board": "금융권 알바(인턴)",
-   "closed": false,
    "first_seen": "2026-12-09T16:11:40+09:00",
    "also": []
   },
@@ -2551,6 +2459,12 @@ window.JOBS_DATA = {
   "KKB:15279069-655095": "2026-12-09",
   "독취사:16996348-13392761": "2026-12-10",
   "독취사:16996348-13392762": "2026-12-10",
-  "KKB:15279069-653317": "2026-12-11"
+  "KKB:15279069-653317": "2026-12-11",
+  "독취사:16996348-13389145": "2026-12-12",
+  "독취사:16996348-13389146": "2026-12-12",
+  "KKB:15279069-655988": "2026-12-12",
+  "KKB:15279069-655724": "2026-12-12",
+  "KKB:15279069-655474": "2026-12-12",
+  "KKB:15279069-655419": "2026-12-12"
  }
 };
