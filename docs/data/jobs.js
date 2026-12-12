@@ -1,6 +1,51 @@
 window.JOBS_DATA = {
  "jobs": [
   {
+   "source": "금융투자협회",
+   "source_id": "43517",
+   "title": "[GB투자자문] 채권 리서치·투자콘텐츠 대학생 인턴 채용 (~12/18)",
+   "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43517",
+   "company": "GB투자자문",
+   "posted_at": "2026-12-11",
+   "deadline": "2026-12-18",
+   "uid": "금융투자협회:43517",
+   "category": "운용사",
+   "board": "",
+   "closed": false,
+   "first_seen": "2026-12-12T14:21:43+09:00",
+   "also": []
+  },
+  {
+   "source": "금융투자협회",
+   "source_id": "43521",
+   "title": "[토브자산운용] 주식운용본부 인턴 채용",
+   "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43521",
+   "company": "토브자산운용",
+   "posted_at": "2026-12-11",
+   "deadline": "",
+   "uid": "금융투자협회:43521",
+   "category": "운용사",
+   "board": "",
+   "closed": false,
+   "first_seen": "2026-12-12T14:21:43+09:00",
+   "also": []
+  },
+  {
+   "source": "청년일경험포털",
+   "source_id": "PG0020393202612110005",
+   "title": "[씨이경영컨설팅] POS활용 AX로 소상공인 마케팅 역량강화",
+   "url": "https://yw.work24.go.kr/d/a/prgmDtl/11xGP1XTkq",
+   "company": "주식회사 씨이경영컨설팅",
+   "posted_at": "2026-12-11",
+   "deadline": "2026-12-20",
+   "uid": "청년일경험포털:PG0020393202612110005",
+   "category": "컨설팅",
+   "board": "",
+   "closed": false,
+   "first_seen": "2026-12-12T14:21:43+09:00",
+   "also": []
+  },
+  {
    "source": "아이컨 커리어",
    "source_id": "18633550-70839",
    "title": "[Bain & Company] Team-based ACT 모집 공고 - 12/15 ~ 2027/01/31 (494)",
