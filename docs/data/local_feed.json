@@ -1,48 +1,22 @@
 {
- "checked_at": "2026-12-11T15:06:22+09:00",
+ "checked_at": "2026-12-12T14:21:14+09:00",
  "sources": {
   "금융투자협회": {
    "ok": true,
    "fetched": 20,
    "matched": 20,
-   "at": "2026-12-11T15:06:22+09:00",
-   "sec": 3.5
+   "at": "2026-12-12T14:21:14+09:00",
+   "sec": 3.6
   },
   "청년일경험포털": {
    "ok": true,
-   "fetched": 144,
-   "matched": 3,
-   "at": "2026-12-11T15:06:22+09:00",
+   "fetched": 153,
+   "matched": 4,
+   "at": "2026-12-12T14:21:14+09:00",
    "sec": 5.1
   }
  },
  "items": [
-  {
-   "source": "금융투자협회",
-   "source_id": "43167",
-   "title": "[한국자산평가][대체2] 신입(인턴)직원 채용 공고",
-   "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43167",
-   "company": "한국자산평가",
-   "posted_at": "2026-11-16",
-   "deadline": "",
-   "uid": "금융투자협회:43167",
-   "category": "기타 금융사",
-   "board": "",
-   "closed": false
-  },
-  {
-   "source": "금융투자협회",
-   "source_id": "43180",
-   "title": "[한국투자증권] 리서치본부 인턴 모집 (자산배분/ETF RA)",
-   "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43180",
-   "company": "한국투자증권",
-   "posted_at": "2026-11-17",
-   "deadline": "",
-   "uid": "금융투자협회:43180",
-   "category": "증권사",
-   "board": "",
-   "closed": false
-  },
   {
    "source": "금융투자협회",
    "source_id": "43189",
@@ -274,6 +248,45 @@
    "deadline": "",
    "uid": "금융투자협회:43499",
    "category": "기타 금융사",
+   "board": "",
+   "closed": false
+  },
+  {
+   "source": "금융투자협회",
+   "source_id": "43517",
+   "title": "[GB투자자문] 채권 리서치·투자콘텐츠 대학생 인턴 채용 (~12/18)",
+   "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43517",
+   "company": "GB투자자문",
+   "posted_at": "2026-12-11",
+   "deadline": "2026-12-18",
+   "uid": "금융투자협회:43517",
+   "category": "운용사",
+   "board": "",
+   "closed": false
+  },
+  {
+   "source": "금융투자협회",
+   "source_id": "43521",
+   "title": "[토브자산운용] 주식운용본부 인턴 채용",
+   "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43521",
+   "company": "토브자산운용",
+   "posted_at": "2026-12-11",
+   "deadline": "",
+   "uid": "금융투자협회:43521",
+   "category": "운용사",
+   "board": "",
+   "closed": false
+  },
+  {
+   "source": "청년일경험포털",
+   "source_id": "PG0020393202612110005",
+   "title": "[씨이경영컨설팅] POS활용 AX로 소상공인 마케팅 역량강화",
+   "url": "https://yw.work24.go.kr/d/a/prgmDtl/11xGP1XTkq",
+   "company": "주식회사 씨이경영컨설팅",
+   "posted_at": "2026-12-11",
+   "deadline": "2026-12-20",
+   "uid": "청년일경험포털:PG0020393202612110005",
+   "category": "컨설팅",
    "board": "",
    "closed": false
   },
