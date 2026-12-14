@@ -1,6 +1,36 @@
 {
  "jobs": [
   {
+   "source": "링커리어",
+   "source_id": "371050",
+   "title": "[카카오뱅크] 브랜드 디자인 어시스턴트 (체험형 인턴)",
+   "url": "https://linkareer.com/activity/371050",
+   "company": "카카오뱅크",
+   "posted_at": "",
+   "deadline": "2026-12-23",
+   "uid": "링커리어:371050",
+   "category": "은행",
+   "board": "",
+   "closed": false,
+   "first_seen": "2026-12-14T14:34:27+09:00",
+   "also": []
+  },
+  {
+   "source": "금융투자협회",
+   "source_id": "43544",
+   "title": "[채용공고(YNP자산운용)] 부동산 투자본부 '인턴' (채용전환형) 채용",
+   "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43544",
+   "company": "와이앤피자산운용",
+   "posted_at": "2026-12-14",
+   "deadline": "",
+   "uid": "금융투자협회:43544",
+   "category": "운용사",
+   "board": "",
+   "closed": false,
+   "first_seen": "2026-12-14T14:34:27+09:00",
+   "also": []
+  },
+  {
    "source": "금융투자협회",
    "source_id": "43538",
    "title": "[씨앗자산운용] 자산운용본부 주식운용팀 채용연계형 인턴 모집 (~12/20)",
@@ -48,7 +78,7 @@
   {
    "source": "금융투자협회",
    "source_id": "43521",
-   "title": "[토브자산운용] 주식운용본부 인턴 채용",
+   "title": "[토브자산운용] 주식운용본부 인턴 채용(*제출서류 추가)",
    "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43521",
    "company": "토브자산운용",
    "posted_at": "2026-12-11",
