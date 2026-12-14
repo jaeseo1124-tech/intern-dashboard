@@ -2,6 +2,36 @@
  "jobs": [
   {
    "source": "금융투자협회",
+   "source_id": "43538",
+   "title": "[씨앗자산운용] 자산운용본부 주식운용팀 채용연계형 인턴 모집 (~12/20)",
+   "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43538",
+   "company": "씨앗자산운용",
+   "posted_at": "2026-12-14",
+   "deadline": "2026-12-20",
+   "uid": "금융투자협회:43538",
+   "category": "운용사",
+   "board": "",
+   "closed": false,
+   "first_seen": "2026-12-14T11:57:20+09:00",
+   "also": []
+  },
+  {
+   "source": "금융투자협회",
+   "source_id": "43540",
+   "title": "[한국자산평가][지수사업본부] 경력 및 신입(인턴)직원 채용 공고",
+   "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43540",
+   "company": "한국자산평가",
+   "posted_at": "2026-12-14",
+   "deadline": "",
+   "uid": "금융투자협회:43540",
+   "category": "기타 금융사",
+   "board": "",
+   "closed": false,
+   "first_seen": "2026-12-14T11:57:20+09:00",
+   "also": []
+  },
+  {
+   "source": "금융투자협회",
    "source_id": "43517",
    "title": "[GB투자자문] 채권 리서치·투자콘텐츠 대학생 인턴 채용 (~12/18)",
    "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43517",
@@ -1303,7 +1333,7 @@
   {
    "source": "KKB",
    "source_id": "15279069-656288",
-   "title": "㈜에스더블유인베스트먼트 투자부문 인턴사원 채용",
+   "title": "[공고 마감] ㈜에스더블유인베스트먼트 투자부문 인턴사원 채용",
    "url": "https://cafe.naver.com/ca-fe/cafes/15279069/articles/656288",
    "company": "에스더블유인베스트먼트",
    "posted_at": "2026-12-08T09:29+09:00",
