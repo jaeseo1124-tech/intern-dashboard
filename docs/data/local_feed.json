@@ -1,35 +1,22 @@
 {
- "checked_at": "2026-12-14T16:16:21+09:00",
+ "checked_at": "2026-12-14T16:43:54+09:00",
  "sources": {
   "금융투자협회": {
    "ok": true,
    "fetched": 20,
    "matched": 20,
-   "at": "2026-12-14T16:16:21+09:00",
-   "sec": 2.8
+   "at": "2026-12-14T16:43:54+09:00",
+   "sec": 4.5
   },
   "청년일경험포털": {
    "ok": true,
-   "fetched": 120,
+   "fetched": 122,
    "matched": 4,
-   "at": "2026-12-14T16:16:21+09:00",
-   "sec": 4.3
+   "at": "2026-12-14T16:43:54+09:00",
+   "sec": 8.7
   }
  },
  "items": [
-  {
-   "source": "금융투자협회",
-   "source_id": "43277",
-   "title": "[블랙보드자산운용] 운용지원본부 체험형 인턴 채용_채용완료",
-   "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43277",
-   "company": "블랙보드자산운용",
-   "posted_at": "2026-11-24",
-   "deadline": "",
-   "uid": "금융투자협회:43277",
-   "category": "운용사",
-   "board": "",
-   "closed": true
-  },
   {
    "source": "금융투자협회",
    "source_id": "43283",
@@ -273,6 +260,19 @@
    "posted_at": "2026-12-14",
    "deadline": "",
    "uid": "금융투자협회:43544",
+   "category": "운용사",
+   "board": "",
+   "closed": false
+  },
+  {
+   "source": "금융투자협회",
+   "source_id": "43556",
+   "title": "[페블스톤자산운용] 펀드회계팀 채용연계형 인턴 채용",
+   "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43556",
+   "company": "페블스톤자산운용",
+   "posted_at": "2026-12-14",
+   "deadline": "",
+   "uid": "금융투자협회:43556",
    "category": "운용사",
    "board": "",
    "closed": false
