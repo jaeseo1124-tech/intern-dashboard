@@ -1,6 +1,36 @@
 window.JOBS_DATA = {
  "jobs": [
   {
+   "source": "한국벤처캐피탈협회",
+   "source_id": "3454",
+   "title": "에스브이인베스트먼트(주) 바이오∙헬스케어실 투자심사 인턴 채용",
+   "url": "https://www.kvca.or.kr/Program/user_board/listbody.html?a_gb=board&a_cd=7&a_item=0&sm=3_2&type=R&po_no=3454",
+   "company": "에스브이인베스트먼트",
+   "posted_at": "2026-12-15",
+   "deadline": "",
+   "uid": "한국벤처캐피탈협회:3454",
+   "category": "PE/VC",
+   "board": "",
+   "closed": false,
+   "first_seen": "2026-12-15T11:36:27+09:00",
+   "also": []
+  },
+  {
+   "source": "링커리어",
+   "source_id": "371238",
+   "title": "[스터디라이브] 대학생 병행 가능 글로벌 앱 숏폼 광고 영상 제작 (주 15시간 · 4대보험 · 대표이사 추천서)",
+   "url": "https://linkareer.com/activity/371238",
+   "company": "스터디라이브",
+   "posted_at": "",
+   "deadline": "2026-12-31",
+   "uid": "링커리어:371238",
+   "category": "기타 금융사",
+   "board": "",
+   "closed": false,
+   "first_seen": "2026-12-15T11:36:27+09:00",
+   "also": []
+  },
+  {
    "source": "링커리어",
    "source_id": "371174",
    "title": "[에이비엘생명보험] 선임계리사지원팀/계리분석팀 인턴채용",
