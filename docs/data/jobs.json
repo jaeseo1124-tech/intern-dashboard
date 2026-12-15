@@ -1,6 +1,21 @@
 {
  "jobs": [
   {
+   "source": "아이컨 커리어",
+   "source_id": "18633550-70845",
+   "title": "[PwC 컨설팅] 프로젝트 RA 채용 공고 (#499)",
+   "url": "https://cafe.naver.com/ca-fe/cafes/18633550/articles/70845",
+   "company": "PwC 컨설팅",
+   "posted_at": "2026-12-15T16:14+09:00",
+   "deadline": "",
+   "uid": "아이컨 커리어:18633550-70845",
+   "category": "컨설팅",
+   "board": "컨설팅/VC/PE 인턴 하이포",
+   "closed": false,
+   "first_seen": "2026-12-15T16:16:53+09:00",
+   "also": []
+  },
+  {
    "source": "링커리어",
    "source_id": "371270",
    "title": "[카카오뱅크] 인사운영(HRM) 어시스턴트 (체험형 인턴)",
@@ -13,7 +28,15 @@
    "board": "",
    "closed": false,
    "first_seen": "2026-12-15T13:23:38+09:00",
-   "also": []
+   "also": [
+    {
+     "uid": "독취사:16996348-13404642",
+     "source": "독취사",
+     "board": "[공고] 인턴",
+     "url": "https://cafe.naver.com/ca-fe/cafes/16996348/articles/13404642",
+     "seen": "2026-12-15T16:16:53+09:00"
+    }
+   ]
   },
   {
    "source": "링커리어",
