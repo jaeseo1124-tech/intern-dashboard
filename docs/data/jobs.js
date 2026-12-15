@@ -2,6 +2,36 @@ window.JOBS_DATA = {
  "jobs": [
   {
    "source": "링커리어",
+   "source_id": "371483",
+   "title": "[EY한영] 금융감사부문 보험계리직군 인턴",
+   "url": "https://linkareer.com/activity/371483",
+   "company": "EY한영",
+   "posted_at": "",
+   "deadline": "2026-12-21",
+   "uid": "링커리어:371483",
+   "category": "기타 금융사",
+   "board": "",
+   "closed": false,
+   "first_seen": "2026-12-16T00:01:47+09:00",
+   "also": []
+  },
+  {
+   "source": "링커리어",
+   "source_id": "371481",
+   "title": "[EY한영] 컨설팅부문 Digital 컨설팅 인턴",
+   "url": "https://linkareer.com/activity/371481",
+   "company": "EY한영",
+   "posted_at": "",
+   "deadline": "2026-12-21",
+   "uid": "링커리어:371481",
+   "category": "컨설팅",
+   "board": "",
+   "closed": false,
+   "first_seen": "2026-12-16T00:01:47+09:00",
+   "also": []
+  },
+  {
+   "source": "링커리어",
    "source_id": "371459",
    "title": "[한-아세안센터] Project Assistant of Trade and Investment Unit",
    "url": "https://linkareer.com/activity/371459",
