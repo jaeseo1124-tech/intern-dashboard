@@ -2,6 +2,21 @@ window.JOBS_DATA = {
  "jobs": [
   {
    "source": "아이컨 커리어",
+   "source_id": "18633550-70846",
+   "title": "BNZ파트너스 Research Assistant 모집공고 (#495)",
+   "url": "https://cafe.naver.com/ca-fe/cafes/18633550/articles/70846",
+   "company": "BNZ파트너스",
+   "posted_at": "2026-12-15T16:50+09:00",
+   "deadline": "",
+   "uid": "아이컨 커리어:18633550-70846",
+   "category": "컨설팅",
+   "board": "컨설팅/VC/PE 인턴 하이포",
+   "closed": false,
+   "first_seen": "2026-12-15T16:51:56+09:00",
+   "also": []
+  },
+  {
+   "source": "아이컨 커리어",
    "source_id": "18633550-70845",
    "title": "[PwC 컨설팅] 프로젝트 RA 채용 공고 (#499)",
    "url": "https://cafe.naver.com/ca-fe/cafes/18633550/articles/70845",
