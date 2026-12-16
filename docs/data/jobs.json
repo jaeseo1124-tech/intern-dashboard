@@ -2,6 +2,36 @@
  "jobs": [
   {
    "source": "링커리어",
+   "source_id": "371551",
+   "title": "[MG캐피탈] 2027년 채용 연계형 인턴 채용공고",
+   "url": "https://linkareer.com/activity/371551",
+   "company": "MG캐피탈",
+   "posted_at": "",
+   "deadline": "2026-12-20",
+   "uid": "링커리어:371551",
+   "category": "기타 금융사",
+   "board": "",
+   "closed": false,
+   "first_seen": "2026-12-16T15:02:04+09:00",
+   "also": [
+    {
+     "uid": "독취사:16996348-13405103",
+     "source": "독취사",
+     "board": "[공고] 인턴",
+     "url": "https://cafe.naver.com/ca-fe/cafes/16996348/articles/13405103",
+     "seen": "2026-12-16T15:02:04+09:00"
+    },
+    {
+     "uid": "독취사:16996348-13405102",
+     "source": "독취사",
+     "board": "[공고] 금융권",
+     "url": "https://cafe.naver.com/ca-fe/cafes/16996348/articles/13405102",
+     "seen": "2026-12-16T15:02:04+09:00"
+    }
+   ]
+  },
+  {
+   "source": "링커리어",
    "source_id": "371483",
    "title": "[EY한영] 금융감사부문 보험계리직군 인턴",
    "url": "https://linkareer.com/activity/371483",
