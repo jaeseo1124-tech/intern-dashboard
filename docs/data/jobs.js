@@ -1,6 +1,36 @@
 window.JOBS_DATA = {
  "jobs": [
   {
+   "source": "링커리어",
+   "source_id": "371749",
+   "title": "[대한무역투자진흥공사] 2027년 1기 체험형 청년인턴 모집",
+   "url": "https://linkareer.com/activity/371749",
+   "company": "대한무역투자진흥공사",
+   "posted_at": "",
+   "deadline": "2026-12-30",
+   "uid": "링커리어:371749",
+   "category": "공기업",
+   "board": "",
+   "closed": false,
+   "first_seen": "2026-12-17T04:41:05+09:00",
+   "also": []
+  },
+  {
+   "source": "링커리어",
+   "source_id": "371748",
+   "title": "[한화투자증권] 리서치센터 기업분석팀 RA(Research Assistant)",
+   "url": "https://linkareer.com/activity/371748",
+   "company": "한화투자증권",
+   "posted_at": "",
+   "deadline": "2026-12-28",
+   "uid": "링커리어:371748",
+   "category": "증권사",
+   "board": "",
+   "closed": false,
+   "first_seen": "2026-12-17T04:41:05+09:00",
+   "also": []
+  },
+  {
    "source": "아이컨 커리어",
    "source_id": "18633550-70852",
    "title": "[Bain & Company] Team-based ACT 모집 공고 - 12/21 ~ 2027/01/22",
@@ -786,24 +816,6 @@ window.JOBS_DATA = {
   },
   {
    "source": "금융투자협회",
-   "source_id": "43249",
-   "title": "[로버스트자산운용] 글로벌매크로운용팀 인턴 채용(~12/09까지)",
-   "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43249",
-   "company": "로버스트자산운용",
-   "posted_at": "2026-11-23",
-   "deadline": "2026-12-09",
-   "extra": {
-    "hint": "금융"
-   },
-   "uid": "금융투자협회:43249",
-   "category": "운용사",
-   "board": "",
-   "closed": false,
-   "first_seen": "2026-12-09T16:11:40+09:00",
-   "also": []
-  },
-  {
-   "source": "금융투자협회",
    "source_id": "43228",
    "title": "[하나자산운용] 채권운용본부 채권운용2팀 인턴 채용 (육휴대체인력)",
    "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43228",
@@ -1421,82 +1433,6 @@ window.JOBS_DATA = {
    "also": []
   },
   {
-   "source": "청년일경험포털",
-   "source_id": "PG0031168202611180001",
-   "title": "[국취연계형] (도안회계법인) 미래내일 일경험(제로인턴) 17기 - 경영사무",
-   "url": "https://yw.work24.go.kr/d/a/prgmDtl/feTDtQyMNw",
-   "company": "도안회계법인",
-   "posted_at": "2026-12-04",
-   "deadline": "2026-12-09",
-   "extra": {
-    "job": "경영·사무",
-    "region": "서울"
-   },
-   "uid": "청년일경험포털:PG0031168202611180001",
-   "category": "기타 금융사",
-   "board": "",
-   "closed": false,
-   "first_seen": "2026-12-09T16:11:40+09:00",
-   "also": []
-  },
-  {
-   "source": "청년일경험포털",
-   "source_id": "PG0031235202611190003",
-   "title": "[(사)보험개발원 자동차기술연구소] 2026년 청년일경험 프로그램_경영·사무(기술연구)",
-   "url": "https://yw.work24.go.kr/d/a/prgmDtl/xiDhvE5kdw",
-   "company": "(사)보험개발원 자동차기술연구소",
-   "posted_at": "2026-11-30",
-   "deadline": "2026-12-09",
-   "extra": {
-    "job": "경영·사무",
-    "region": "경기"
-   },
-   "uid": "청년일경험포털:PG0031235202611190003",
-   "category": "공기업",
-   "board": "",
-   "closed": false,
-   "first_seen": "2026-12-09T16:11:40+09:00",
-   "also": []
-  },
-  {
-   "source": "청년일경험포털",
-   "source_id": "PG0031235202611190002",
-   "title": "[(사)보험개발원 자동차기술연구소] 2026년 청년일경험 프로그램_경영·사무(시험연구)",
-   "url": "https://yw.work24.go.kr/d/a/prgmDtl/xiDhuODsfX",
-   "company": "(사)보험개발원 자동차기술연구소",
-   "posted_at": "2026-11-30",
-   "deadline": "2026-12-09",
-   "extra": {
-    "job": "경영·사무",
-    "region": "경기"
-   },
-   "uid": "청년일경험포털:PG0031235202611190002",
-   "category": "공기업",
-   "board": "",
-   "closed": false,
-   "first_seen": "2026-12-09T16:11:40+09:00",
-   "also": []
-  },
-  {
-   "source": "청년일경험포털",
-   "source_id": "PG0031235202611190001",
-   "title": "[(사)보험개발원 자동차기술연구소] 2026년 청년일경험 프로그램_경영·사무(연수기획)",
-   "url": "https://yw.work24.go.kr/d/a/prgmDtl/xiDht0qgZG",
-   "company": "(사)보험개발원 자동차기술연구소",
-   "posted_at": "2026-11-30",
-   "deadline": "2026-12-09",
-   "extra": {
-    "job": "경영·사무",
-    "region": "경기"
-   },
-   "uid": "청년일경험포털:PG0031235202611190001",
-   "category": "공기업",
-   "board": "",
-   "closed": false,
-   "first_seen": "2026-12-09T16:11:40+09:00",
-   "also": []
-  },
-  {
    "source": "독취사",
    "source_id": "16996348-13398559",
    "title": "★[신한은행] 2027년 동계 체험형 청년인턴 채용 (~12/10)",
@@ -1961,26 +1897,6 @@ window.JOBS_DATA = {
    "category": "PE/VC",
    "board": "금융권 알바(인턴)",
    "closed": true,
-   "first_seen": "2026-12-09T16:11:40+09:00",
-   "also": []
-  },
-  {
-   "source": "KKB",
-   "source_id": "15279069-653950",
-   "title": "[E&F PE] 리서치 인턴 채용",
-   "url": "https://cafe.naver.com/ca-fe/cafes/15279069/articles/653950",
-   "company": "E&F PE",
-   "posted_at": "2026-11-02T13:50+09:00",
-   "deadline": "",
-   "extra": {
-    "board": "금융권 알바(인턴)",
-    "need_intern_word": false,
-    "hint": "금융"
-   },
-   "uid": "KKB:15279069-653950",
-   "category": "PE/VC",
-   "board": "금융권 알바(인턴)",
-   "closed": false,
    "first_seen": "2026-12-09T16:11:40+09:00",
    "also": []
   },
@@ -2815,6 +2731,12 @@ window.JOBS_DATA = {
   "독취사:16996348-13390171": "2026-12-14",
   "금융투자협회:43358": "2026-12-15",
   "독취사:16996348-13389149": "2026-12-15",
-  "독취사:16996348-13389148": "2026-12-15"
+  "독취사:16996348-13389148": "2026-12-15",
+  "금융투자협회:43249": "2026-12-17",
+  "청년일경험포털:PG0031168202611180001": "2026-12-17",
+  "청년일경험포털:PG0031235202611190003": "2026-12-17",
+  "청년일경험포털:PG0031235202611190002": "2026-12-17",
+  "청년일경험포털:PG0031235202611190001": "2026-12-17",
+  "KKB:15279069-653950": "2026-12-17"
  }
 };
