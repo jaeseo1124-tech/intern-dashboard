@@ -1,6 +1,21 @@
 window.JOBS_DATA = {
  "jobs": [
   {
+   "source": "한국벤처캐피탈협회",
+   "source_id": "3455",
+   "title": "한국투자파트너스(주) 심사역 인턴 채용",
+   "url": "https://www.kvca.or.kr/Program/user_board/listbody.html?a_gb=board&a_cd=7&a_item=0&sm=3_2&type=R&po_no=3455",
+   "company": "한국투자파트너스",
+   "posted_at": "2026-12-16",
+   "deadline": "",
+   "uid": "한국벤처캐피탈협회:3455",
+   "category": "PE/VC",
+   "board": "",
+   "closed": false,
+   "first_seen": "2026-12-16T16:36:50+09:00",
+   "also": []
+  },
+  {
    "source": "KKB",
    "source_id": "15279069-656696",
    "title": "[이지스투자파트너스] 인턴 채용 공고",
