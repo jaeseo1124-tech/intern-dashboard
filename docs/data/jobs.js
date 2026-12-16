@@ -1,6 +1,21 @@
 window.JOBS_DATA = {
  "jobs": [
   {
+   "source": "KKB",
+   "source_id": "15279069-656696",
+   "title": "[이지스투자파트너스] 인턴 채용 공고",
+   "url": "https://cafe.naver.com/ca-fe/cafes/15279069/articles/656696",
+   "company": "이지스투자파트너스",
+   "posted_at": "2026-12-16T15:24+09:00",
+   "deadline": "",
+   "uid": "KKB:15279069-656696",
+   "category": "PE/VC",
+   "board": "금융권 알바(인턴)",
+   "closed": false,
+   "first_seen": "2026-12-16T15:31:48+09:00",
+   "also": []
+  },
+  {
    "source": "링커리어",
    "source_id": "371551",
    "title": "[MG캐피탈] 2027년 채용 연계형 인턴 채용공고",
