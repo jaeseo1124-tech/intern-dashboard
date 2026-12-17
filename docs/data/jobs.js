@@ -1,6 +1,51 @@
 window.JOBS_DATA = {
  "jobs": [
   {
+   "source": "KKB",
+   "source_id": "15279069-656752",
+   "title": "[안다자산운용] 주식운용본부 인턴 채용공고",
+   "url": "https://cafe.naver.com/ca-fe/cafes/15279069/articles/656752",
+   "company": "안다자산운용",
+   "posted_at": "2026-12-17T15:15+09:00",
+   "deadline": "",
+   "uid": "KKB:15279069-656752",
+   "category": "운용사",
+   "board": "금융권 알바(인턴)",
+   "closed": false,
+   "first_seen": "2026-12-17T16:10:41+09:00",
+   "also": []
+  },
+  {
+   "source": "아이컨 커리어",
+   "source_id": "18633550-70854",
+   "title": "병원 AI헬스케어 관련 정보화전략(ISP) 수립 프로젝트 RA 모집 (#503)",
+   "url": "https://cafe.naver.com/ca-fe/cafes/18633550/articles/70854",
+   "company": "병원",
+   "posted_at": "2026-12-17T11:21+09:00",
+   "deadline": "",
+   "uid": "아이컨 커리어:18633550-70854",
+   "category": "컨설팅",
+   "board": "컨설팅/VC/PE 인턴 하이포",
+   "closed": false,
+   "first_seen": "2026-12-17T16:10:41+09:00",
+   "also": []
+  },
+  {
+   "source": "아이컨 커리어",
+   "source_id": "18633550-70853",
+   "title": "[Alvarez & Marsal Korea] Project Intern 모집 공고 (#502)",
+   "url": "https://cafe.naver.com/ca-fe/cafes/18633550/articles/70853",
+   "company": "Alvarez & Marsal Korea",
+   "posted_at": "2026-12-17T11:16+09:00",
+   "deadline": "",
+   "uid": "아이컨 커리어:18633550-70853",
+   "category": "컨설팅",
+   "board": "컨설팅/VC/PE 인턴 하이포",
+   "closed": false,
+   "first_seen": "2026-12-17T16:10:41+09:00",
+   "also": []
+  },
+  {
    "source": "링커리어",
    "source_id": "371749",
    "title": "[대한무역투자진흥공사] 2027년 1기 체험형 청년인턴 모집",
