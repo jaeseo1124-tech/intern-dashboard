@@ -1346,25 +1346,6 @@ window.JOBS_DATA = {
   },
   {
    "source": "링커리어",
-   "source_id": "369665",
-   "title": "[EY한영] 금융컨설팅본부 비즈니스 전략 컨설팅 인턴",
-   "url": "https://linkareer.com/activity/369665",
-   "company": "EY한영",
-   "posted_at": "",
-   "deadline": "2026-12-10",
-   "extra": {
-    "org": "EY한영",
-    "recruitType": "NORMAL"
-   },
-   "uid": "링커리어:369665",
-   "category": "컨설팅",
-   "board": "",
-   "closed": false,
-   "first_seen": "2026-12-09T16:11:40+09:00",
-   "also": []
-  },
-  {
-   "source": "링커리어",
    "source_id": "369540",
    "title": "[카카오페이] [어시스턴트] 상생사업 업무 지원",
    "url": "https://linkareer.com/activity/369540",
@@ -1476,33 +1457,6 @@ window.JOBS_DATA = {
    "closed": false,
    "first_seen": "2026-12-09T16:11:40+09:00",
    "also": []
-  },
-  {
-   "source": "독취사",
-   "source_id": "16996348-13398559",
-   "title": "★[신한은행] 2027년 동계 체험형 청년인턴 채용 (~12/10)",
-   "url": "https://cafe.naver.com/ca-fe/cafes/16996348/articles/13398559",
-   "company": "신한은행",
-   "posted_at": "2026-12-04T16:54+09:00",
-   "deadline": "2026-12-10",
-   "extra": {
-    "board": "[공고] 인턴",
-    "need_intern_word": false
-   },
-   "uid": "독취사:16996348-13398559",
-   "category": "은행",
-   "board": "[공고] 인턴",
-   "closed": false,
-   "first_seen": "2026-12-09T16:11:40+09:00",
-   "also": [
-    {
-     "uid": "독취사:16996348-13398560",
-     "source": "독취사",
-     "board": "[공고] 금융권",
-     "url": "https://cafe.naver.com/ca-fe/cafes/16996348/articles/13398560",
-     "seen": "2026-12-09T16:11:40+09:00"
-    }
-   ]
   },
   {
    "source": "독취사",
@@ -1922,26 +1876,6 @@ window.JOBS_DATA = {
    "category": "증권사",
    "board": "금융권 알바(인턴)",
    "closed": false,
-   "first_seen": "2026-12-09T16:11:40+09:00",
-   "also": []
-  },
-  {
-   "source": "KKB",
-   "source_id": "15279069-654003",
-   "title": "[마감] 어펄마캐피탈 (구 스탠다드차타드프라이빗에쿼티) 펀드 관리팀 인턴 채용",
-   "url": "https://cafe.naver.com/ca-fe/cafes/15279069/articles/654003",
-   "company": "어펄마캐피탈",
-   "posted_at": "2026-11-03T09:53+09:00",
-   "deadline": "",
-   "extra": {
-    "board": "금융권 알바(인턴)",
-    "need_intern_word": false,
-    "hint": "금융"
-   },
-   "uid": "KKB:15279069-654003",
-   "category": "PE/VC",
-   "board": "금융권 알바(인턴)",
-   "closed": true,
    "first_seen": "2026-12-09T16:11:40+09:00",
    "also": []
   },
@@ -2782,6 +2716,10 @@ window.JOBS_DATA = {
   "청년일경험포털:PG0031235202611190003": "2026-12-17",
   "청년일경험포털:PG0031235202611190002": "2026-12-17",
   "청년일경험포털:PG0031235202611190001": "2026-12-17",
-  "KKB:15279069-653950": "2026-12-17"
+  "KKB:15279069-653950": "2026-12-17",
+  "링커리어:369665": "2026-12-18",
+  "독취사:16996348-13398559": "2026-12-18",
+  "독취사:16996348-13398560": "2026-12-18",
+  "KKB:15279069-654003": "2026-12-18"
  }
 };
