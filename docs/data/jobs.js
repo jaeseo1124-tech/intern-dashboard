@@ -1,6 +1,36 @@
 window.JOBS_DATA = {
  "jobs": [
   {
+   "source": "링커리어",
+   "source_id": "372339",
+   "title": "[EY Parthenon] VCS팀(Value Creation Strategy)채용 전환형 인턴",
+   "url": "https://linkareer.com/activity/372339",
+   "company": "EY Parthenon",
+   "posted_at": "",
+   "deadline": "2026-12-26",
+   "uid": "링커리어:372339",
+   "category": "컨설팅",
+   "board": "",
+   "closed": false,
+   "first_seen": "2026-12-18T23:10:28+09:00",
+   "also": []
+  },
+  {
+   "source": "링커리어",
+   "source_id": "372314",
+   "title": "[딜로이트 컨설팅] 경영자문부문 Monitor Deloitte M&A 프로젝트 인턴",
+   "url": "https://linkareer.com/activity/372314",
+   "company": "딜로이트 컨설팅",
+   "posted_at": "",
+   "deadline": "2027-01-14",
+   "uid": "링커리어:372314",
+   "category": "컨설팅",
+   "board": "",
+   "closed": false,
+   "first_seen": "2026-12-18T23:10:28+09:00",
+   "also": []
+  },
+  {
    "source": "독취사",
    "source_id": "16996348-13406323",
    "title": "★총 70명! [건강보험심사평가원] 체험형 인턴 신입(장애인) 채용 (~12/23)",
