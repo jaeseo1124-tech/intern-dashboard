@@ -808,32 +808,6 @@ window.JOBS_DATA = {
   },
   {
    "source": "금융투자협회",
-   "source_id": "43351",
-   "title": "[코리아에셋투자증권] 내부회계관리팀 인턴사원 모집",
-   "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43351",
-   "company": "코리아에셋투자증권",
-   "posted_at": "2026-12-01",
-   "deadline": "2026-12-11",
-   "extra": {
-    "hint": "금융"
-   },
-   "uid": "금융투자협회:43351",
-   "category": "증권사",
-   "board": "",
-   "closed": false,
-   "first_seen": "2026-12-09T16:11:40+09:00",
-   "also": [
-    {
-     "uid": "링커리어:370575",
-     "source": "링커리어",
-     "board": "",
-     "url": "https://linkareer.com/activity/370575",
-     "seen": "2026-12-10T22:01:50+09:00"
-    }
-   ]
-  },
-  {
-   "source": "금융투자협회",
    "source_id": "43289",
    "title": "트러스톤자산운용(주) 동계 체험형 인턴 채용공고",
    "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43289",
@@ -1905,26 +1879,6 @@ window.JOBS_DATA = {
    "also": []
   },
   {
-   "source": "KKB",
-   "source_id": "15279069-654179",
-   "title": "KB증권 패시브영업1부 아르바이트(단기근로자) 모집",
-   "url": "https://cafe.naver.com/ca-fe/cafes/15279069/articles/654179",
-   "company": "KB증권",
-   "posted_at": "2026-11-04T16:36+09:00",
-   "deadline": "",
-   "extra": {
-    "board": "금융권 알바(인턴)",
-    "need_intern_word": false,
-    "hint": "금융"
-   },
-   "uid": "KKB:15279069-654179",
-   "category": "증권사",
-   "board": "금융권 알바(인턴)",
-   "closed": false,
-   "first_seen": "2026-12-09T16:11:40+09:00",
-   "also": []
-  },
-  {
    "source": "아이컨 커리어",
    "source_id": "18633550-70817",
    "title": "삼정KPMG Strategy Group – RA 모집 (#479)",
@@ -2765,6 +2719,9 @@ window.JOBS_DATA = {
   "링커리어:369665": "2026-12-18",
   "독취사:16996348-13398559": "2026-12-18",
   "독취사:16996348-13398560": "2026-12-18",
-  "KKB:15279069-654003": "2026-12-18"
+  "KKB:15279069-654003": "2026-12-18",
+  "금융투자협회:43351": "2026-12-19",
+  "링커리어:370575": "2026-12-19",
+  "KKB:15279069-654179": "2026-12-19"
  }
 };
