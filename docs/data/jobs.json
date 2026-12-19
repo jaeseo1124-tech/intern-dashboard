@@ -1839,46 +1839,6 @@
    "also": []
   },
   {
-   "source": "KKB",
-   "source_id": "15279069-654226",
-   "title": "[NH투자증권] 퇴직연금 사무보조 아르바이트 채용(지원마감)",
-   "url": "https://cafe.naver.com/ca-fe/cafes/15279069/articles/654226",
-   "company": "NH투자증권",
-   "posted_at": "2026-11-05T12:43+09:00",
-   "deadline": "",
-   "extra": {
-    "board": "금융권 알바(인턴)",
-    "need_intern_word": false,
-    "hint": "금융"
-   },
-   "uid": "KKB:15279069-654226",
-   "category": "증권사",
-   "board": "금융권 알바(인턴)",
-   "closed": true,
-   "first_seen": "2026-12-09T16:11:40+09:00",
-   "also": []
-  },
-  {
-   "source": "KKB",
-   "source_id": "15279069-654187",
-   "title": "[인턴] 에픽플랫폼파트너스 - 모집 완료",
-   "url": "https://cafe.naver.com/ca-fe/cafes/15279069/articles/654187",
-   "company": "에픽플랫폼파트너스",
-   "posted_at": "2026-11-05T06:40+09:00",
-   "deadline": "",
-   "extra": {
-    "board": "금융권 알바(인턴)",
-    "need_intern_word": false,
-    "hint": "금융"
-   },
-   "uid": "KKB:15279069-654187",
-   "category": "기타 금융사",
-   "board": "금융권 알바(인턴)",
-   "closed": true,
-   "first_seen": "2026-12-09T16:11:40+09:00",
-   "also": []
-  },
-  {
    "source": "아이컨 커리어",
    "source_id": "18633550-70817",
    "title": "삼정KPMG Strategy Group – RA 모집 (#479)",
@@ -2722,6 +2682,8 @@
   "KKB:15279069-654003": "2026-12-18",
   "금융투자협회:43351": "2026-12-19",
   "링커리어:370575": "2026-12-19",
-  "KKB:15279069-654179": "2026-12-19"
+  "KKB:15279069-654179": "2026-12-19",
+  "KKB:15279069-654226": "2026-12-20",
+  "KKB:15279069-654187": "2026-12-20"
  }
 }
