@@ -736,24 +736,6 @@
   },
   {
    "source": "금융투자협회",
-   "source_id": "43413",
-   "title": "[우리자산신탁] 채용연계형 인턴 모집 (12/4~12/13)",
-   "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43413",
-   "company": "우리자산신탁",
-   "posted_at": "2026-12-04",
-   "deadline": "2026-12-13",
-   "extra": {
-    "hint": "금융"
-   },
-   "uid": "금융투자협회:43413",
-   "category": "운용사",
-   "board": "",
-   "closed": false,
-   "first_seen": "2026-12-09T16:11:40+09:00",
-   "also": []
-  },
-  {
-   "source": "금융투자협회",
    "source_id": "43399",
    "title": "[IBK자산운용(주)] 전주사무소 인턴사원(계약직) 채용공고",
    "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43399",
@@ -1533,33 +1515,6 @@
   },
   {
    "source": "독취사",
-   "source_id": "16996348-13395171",
-   "title": "★[하나손해보험] 2027년 신입사원 공개채용 (~12/13)",
-   "url": "https://cafe.naver.com/ca-fe/cafes/16996348/articles/13395171",
-   "company": "하나손해보험",
-   "posted_at": "2026-11-30T13:12+09:00",
-   "deadline": "2026-12-13",
-   "extra": {
-    "board": "[공고] 인턴",
-    "need_intern_word": false
-   },
-   "uid": "독취사:16996348-13395171",
-   "category": "기타 금융사",
-   "board": "[공고] 인턴",
-   "closed": false,
-   "first_seen": "2026-12-09T16:11:40+09:00",
-   "also": [
-    {
-     "uid": "링커리어:367821",
-     "source": "링커리어",
-     "board": "",
-     "url": "https://linkareer.com/activity/367821",
-     "seen": "2026-12-09T19:13:03+09:00"
-    }
-   ]
-  },
-  {
-   "source": "독취사",
    "source_id": "16996348-13396766",
    "title": "[한국ESG기준원] 책임투자팀 인턴 공개 채용 (~12/15)",
    "url": "https://cafe.naver.com/ca-fe/cafes/16996348/articles/13396766",
@@ -1815,26 +1770,6 @@
    "category": "운용사",
    "board": "금융권 알바(인턴)",
    "closed": false,
-   "first_seen": "2026-12-09T16:11:40+09:00",
-   "also": []
-  },
-  {
-   "source": "KKB",
-   "source_id": "15279069-654258",
-   "title": "[BNK투자증권] 리서치센터 인턴 모집 (마감)",
-   "url": "https://cafe.naver.com/ca-fe/cafes/15279069/articles/654258",
-   "company": "BNK투자증권",
-   "posted_at": "2026-11-06T09:56+09:00",
-   "deadline": "",
-   "extra": {
-    "board": "금융권 알바(인턴)",
-    "need_intern_word": false,
-    "hint": "금융"
-   },
-   "uid": "KKB:15279069-654258",
-   "category": "증권사",
-   "board": "금융권 알바(인턴)",
-   "closed": true,
    "first_seen": "2026-12-09T16:11:40+09:00",
    "also": []
   },
@@ -2684,6 +2619,10 @@
   "링커리어:370575": "2026-12-19",
   "KKB:15279069-654179": "2026-12-19",
   "KKB:15279069-654226": "2026-12-20",
-  "KKB:15279069-654187": "2026-12-20"
+  "KKB:15279069-654187": "2026-12-20",
+  "금융투자협회:43413": "2026-12-21",
+  "독취사:16996348-13395171": "2026-12-21",
+  "링커리어:367821": "2026-12-21",
+  "KKB:15279069-654258": "2026-12-21"
  }
 }
