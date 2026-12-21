@@ -1,6 +1,21 @@
 window.JOBS_DATA = {
  "jobs": [
   {
+   "source": "금융투자협회",
+   "source_id": "43639",
+   "title": "[신한자산운용] 사업개발팀 채용(인턴)",
+   "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43639",
+   "company": "신한자산운용",
+   "posted_at": "2026-12-21",
+   "deadline": "",
+   "uid": "금융투자협회:43639",
+   "category": "운용사",
+   "board": "",
+   "closed": false,
+   "first_seen": "2026-12-21T15:41:49+09:00",
+   "also": []
+  },
+  {
    "source": "링커리어",
    "source_id": "372584",
    "title": "[EY한영] 컨설팅부문 DX 컨설팅 인턴",
