@@ -1,6 +1,21 @@
 window.JOBS_DATA = {
  "jobs": [
   {
+   "source": "금융투자협회",
+   "source_id": "43638",
+   "title": "[보고펀드자산운용]글로벌대체투자부문 인턴 채용 공고",
+   "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43638",
+   "company": "보고펀드자산운용",
+   "posted_at": "2026-12-21",
+   "deadline": "",
+   "uid": "금융투자협회:43638",
+   "category": "운용사",
+   "board": "",
+   "closed": false,
+   "first_seen": "2026-12-21T14:31:52+09:00",
+   "also": []
+  },
+  {
    "source": "한국벤처캐피탈협회",
    "source_id": "3460",
    "title": "(주)리젠트파트너스 투자팀 인턴 채용 공고(2027년 상반기)",
