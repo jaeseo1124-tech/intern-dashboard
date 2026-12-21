@@ -1,6 +1,36 @@
 window.JOBS_DATA = {
  "jobs": [
   {
+   "source": "금융투자협회",
+   "source_id": "43603",
+   "title": "[부국증권] 금융투자솔루션부 신입직원(인턴) 채용 공고",
+   "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43603",
+   "company": "부국증권",
+   "posted_at": "2026-12-17",
+   "deadline": "",
+   "uid": "금융투자협회:43603",
+   "category": "증권사",
+   "board": "",
+   "closed": false,
+   "first_seen": "2026-12-21T10:38:37+09:00",
+   "also": []
+  },
+  {
+   "source": "청년일경험포털",
+   "source_id": "PG0031155202612180001",
+   "title": "[사회참여형](더벤티 경영지원팀) 재무회계직군 청년인턴 14차",
+   "url": "https://yw.work24.go.kr/d/a/prgmDtl/1o6tpqtgWz",
+   "company": "주식회사에스앤씨세인",
+   "posted_at": "2026-12-18",
+   "deadline": "2026-12-22",
+   "uid": "청년일경험포털:PG0031155202612180001",
+   "category": "기타 금융사",
+   "board": "",
+   "closed": false,
+   "first_seen": "2026-12-21T10:38:37+09:00",
+   "also": []
+  },
+  {
    "source": "링커리어",
    "source_id": "372445",
    "title": "[카카오페이] [어시스턴트] 틴즈 & 시니어 유저 그로스 업무 및 홈 운영 지원",
@@ -103,7 +133,15 @@ window.JOBS_DATA = {
    "board": "금융권 알바(인턴)",
    "closed": false,
    "first_seen": "2026-12-17T16:10:41+09:00",
-   "also": []
+   "also": [
+    {
+     "uid": "금융투자협회:43612",
+     "source": "금융투자협회",
+     "board": "",
+     "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43612",
+     "seen": "2026-12-21T10:38:37+09:00"
+    }
+   ]
   },
   {
    "source": "아이컨 커리어",
