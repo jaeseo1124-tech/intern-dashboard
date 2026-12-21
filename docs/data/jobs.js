@@ -1,6 +1,21 @@
 window.JOBS_DATA = {
  "jobs": [
   {
+   "source": "링커리어",
+   "source_id": "372584",
+   "title": "[EY한영] 컨설팅부문 DX 컨설팅 인턴",
+   "url": "https://linkareer.com/activity/372584",
+   "company": "EY한영",
+   "posted_at": "",
+   "deadline": "2026-12-28",
+   "uid": "링커리어:372584",
+   "category": "컨설팅",
+   "board": "",
+   "closed": false,
+   "first_seen": "2026-12-21T15:27:02+09:00",
+   "also": []
+  },
+  {
    "source": "아이컨 커리어",
    "source_id": "18633550-70865",
    "title": "BCG 프로젝트 SR 공고 (#504)",
