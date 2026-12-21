@@ -1,6 +1,21 @@
 window.JOBS_DATA = {
  "jobs": [
   {
+   "source": "KKB",
+   "source_id": "15279069-656802",
+   "title": "[한국투자신탁운용] ﻿WM담당 파트타이머 채용공고(~12/24)",
+   "url": "https://cafe.naver.com/ca-fe/cafes/15279069/articles/656802",
+   "company": "한국투자신탁운용",
+   "posted_at": "2026-12-21T10:47+09:00",
+   "deadline": "2026-12-24",
+   "uid": "KKB:15279069-656802",
+   "category": "운용사",
+   "board": "금융권 알바(인턴)",
+   "closed": false,
+   "first_seen": "2026-12-21T11:12:00+09:00",
+   "also": []
+  },
+  {
    "source": "금융투자협회",
    "source_id": "43603",
    "title": "[부국증권] 금융투자솔루션부 신입직원(인턴) 채용 공고",
