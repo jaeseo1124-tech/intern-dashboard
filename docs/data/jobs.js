@@ -1,6 +1,21 @@
 window.JOBS_DATA = {
  "jobs": [
   {
+   "source": "링커리어",
+   "source_id": "372616",
+   "title": "[NAVER CLOUD] 금융 클라우드 사업기획 및 B2B 마케팅 지원 (체험형 인턴)",
+   "url": "https://linkareer.com/activity/372616",
+   "company": "NAVER CLOUD",
+   "posted_at": "",
+   "deadline": "2026-12-30",
+   "uid": "링커리어:372616",
+   "category": "기타 금융사",
+   "board": "",
+   "closed": false,
+   "first_seen": "2026-12-21T16:16:48+09:00",
+   "also": []
+  },
+  {
    "source": "금융투자협회",
    "source_id": "43639",
    "title": "[신한자산운용] 사업개발팀 채용(인턴)",
@@ -88,7 +103,22 @@ window.JOBS_DATA = {
    "board": "",
    "closed": false,
    "first_seen": "2026-12-21T14:06:48+09:00",
-   "also": []
+   "also": [
+    {
+     "uid": "독취사:16996348-13407591",
+     "source": "독취사",
+     "board": "[공고] 인턴",
+     "url": "https://cafe.naver.com/ca-fe/cafes/16996348/articles/13407591",
+     "seen": "2026-12-21T16:16:48+09:00"
+    },
+    {
+     "uid": "독취사:16996348-13407592",
+     "source": "독취사",
+     "board": "[공고] 금융권",
+     "url": "https://cafe.naver.com/ca-fe/cafes/16996348/articles/13407592",
+     "seen": "2026-12-21T16:16:48+09:00"
+    }
+   ]
   },
   {
    "source": "KKB",
