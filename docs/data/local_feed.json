@@ -1,48 +1,22 @@
 {
- "checked_at": "2026-12-16T18:56:22+09:00",
+ "checked_at": "2026-12-21T10:37:45+09:00",
  "sources": {
   "금융투자협회": {
    "ok": true,
    "fetched": 20,
    "matched": 20,
-   "at": "2026-12-16T18:56:22+09:00",
-   "sec": 3.1
+   "at": "2026-12-21T10:37:45+09:00",
+   "sec": 3.9
   },
   "청년일경험포털": {
    "ok": true,
-   "fetched": 76,
-   "matched": 5,
-   "at": "2026-12-16T18:56:22+09:00",
-   "sec": 3.7
+   "fetched": 38,
+   "matched": 1,
+   "at": "2026-12-21T10:37:45+09:00",
+   "sec": 2.8
   }
  },
  "items": [
-  {
-   "source": "금융투자협회",
-   "source_id": "43283",
-   "title": "[브레인자산운용] 운용부문 체험형 인턴 채용 (마감)",
-   "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43283",
-   "company": "브레인자산운용",
-   "posted_at": "2026-11-25",
-   "deadline": "",
-   "uid": "금융투자협회:43283",
-   "category": "운용사",
-   "board": "",
-   "closed": true
-  },
-  {
-   "source": "금융투자협회",
-   "source_id": "43284",
-   "title": "[케이와이프라이빗에쿼티] 운용팀 체험형 인턴 채용",
-   "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43284",
-   "company": "케이와이프라이빗에쿼티",
-   "posted_at": "2026-11-25",
-   "deadline": "",
-   "uid": "금융투자협회:43284",
-   "category": "PE/VC",
-   "board": "",
-   "closed": false
-  },
   {
    "source": "금융투자협회",
    "source_id": "43289",
@@ -278,66 +252,40 @@
    "closed": false
   },
   {
-   "source": "청년일경험포털",
-   "source_id": "PG0020393202612110005",
-   "title": "[씨이경영컨설팅] POS활용 AX로 소상공인 마케팅 역량강화",
-   "url": "https://yw.work24.go.kr/d/a/prgmDtl/11xGP1XTkq",
-   "company": "주식회사 씨이경영컨설팅",
-   "posted_at": "2026-12-11",
-   "deadline": "2026-12-20",
-   "uid": "청년일경험포털:PG0020393202612110005",
-   "category": "컨설팅",
+   "source": "금융투자협회",
+   "source_id": "43603",
+   "title": "[부국증권] 금융투자솔루션부 신입직원(인턴) 채용 공고",
+   "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43603",
+   "company": "부국증권",
+   "posted_at": "2026-12-17",
+   "deadline": "",
+   "uid": "금융투자협회:43603",
+   "category": "증권사",
+   "board": "",
+   "closed": false
+  },
+  {
+   "source": "금융투자협회",
+   "source_id": "43612",
+   "title": "[안다자산운용] 주식운용본부 인턴 채용공고",
+   "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43612",
+   "company": "안다자산운용",
+   "posted_at": "2026-12-17",
+   "deadline": "",
+   "uid": "금융투자협회:43612",
+   "category": "운용사",
    "board": "",
    "closed": false
   },
   {
    "source": "청년일경험포털",
-   "source_id": "PG0031137202612040005",
-   "title": "(훈련연계형) [점촌농협] 경영사무직무 3기 일경험",
-   "url": "https://yw.work24.go.kr/d/a/prgmDtl/13Hf4vXthd",
-   "company": "점촌농업협동조합",
-   "posted_at": "2026-12-04",
-   "deadline": "2026-12-17",
-   "uid": "청년일경험포털:PG0031137202612040005",
-   "category": "기타 금융사",
-   "board": "",
-   "closed": false
-  },
-  {
-   "source": "청년일경험포털",
-   "source_id": "PG0031183202612110001",
-   "title": "[건설근로자공제회 대전지사] 공공행정 일경험 6기",
-   "url": "https://yw.work24.go.kr/d/a/prgmDtl/1GZvVE3TeA",
-   "company": "건설근로자공제회",
-   "posted_at": "2026-12-11",
-   "deadline": "2026-12-17",
-   "uid": "청년일경험포털:PG0031183202612110001",
-   "category": "공기업",
-   "board": "",
-   "closed": false
-  },
-  {
-   "source": "청년일경험포털",
-   "source_id": "PG0031231202612150001",
-   "title": "[당감2동새마을금고(본점) 2기] 경영사무 일경험 프로그램",
-   "url": "https://yw.work24.go.kr/d/a/prgmDtl/1rvXvIpPie",
-   "company": "당감2동새마을금고",
-   "posted_at": "2026-12-15",
-   "deadline": "2026-12-20",
-   "uid": "청년일경험포털:PG0031231202612150001",
-   "category": "기타 금융사",
-   "board": "",
-   "closed": false
-  },
-  {
-   "source": "청년일경험포털",
-   "source_id": "PG0031231202612150002",
-   "title": "[당감2동새마을금고(제1지점) 2기] 경영사무 일경험 프로그램",
-   "url": "https://yw.work24.go.kr/d/a/prgmDtl/1rvXvHOSda",
-   "company": "당감2동새마을금고",
-   "posted_at": "2026-12-15",
-   "deadline": "2026-12-20",
-   "uid": "청년일경험포털:PG0031231202612150002",
+   "source_id": "PG0031155202612180001",
+   "title": "[사회참여형](더벤티 경영지원팀) 재무회계직군 청년인턴 14차",
+   "url": "https://yw.work24.go.kr/d/a/prgmDtl/1o6tpqtgWz",
+   "company": "주식회사에스앤씨세인",
+   "posted_at": "2026-12-18",
+   "deadline": "2026-12-22",
+   "uid": "청년일경험포털:PG0031155202612180001",
    "category": "기타 금융사",
    "board": "",
    "closed": false
