@@ -1,35 +1,22 @@
 {
- "checked_at": "2026-12-22T15:01:22+09:00",
+ "checked_at": "2026-12-22T15:11:22+09:00",
  "sources": {
   "금융투자협회": {
    "ok": true,
    "fetched": 20,
    "matched": 20,
-   "at": "2026-12-22T15:01:22+09:00",
-   "sec": 3.7
+   "at": "2026-12-22T15:11:22+09:00",
+   "sec": 4.0
   },
   "청년일경험포털": {
    "ok": true,
    "fetched": 35,
    "matched": 1,
-   "at": "2026-12-22T15:01:22+09:00",
-   "sec": 3.0
+   "at": "2026-12-22T15:11:22+09:00",
+   "sec": 6.1
   }
  },
  "items": [
-  {
-   "source": "금융투자협회",
-   "source_id": "43351",
-   "title": "[코리아에셋투자증권] 내부회계관리팀 인턴사원 모집",
-   "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43351",
-   "company": "코리아에셋투자증권",
-   "posted_at": "2026-12-01",
-   "deadline": "",
-   "uid": "금융투자협회:43351",
-   "category": "증권사",
-   "board": "",
-   "closed": false
-  },
   {
    "source": "금융투자협회",
    "source_id": "43358",
@@ -274,6 +261,19 @@
    "deadline": "",
    "uid": "금융투자협회:43639",
    "category": "운용사",
+   "board": "",
+   "closed": false
+  },
+  {
+   "source": "금융투자협회",
+   "source_id": "43655",
+   "title": "에프앤자산평가 평가사업본부(주식파생실) 인턴직원 채용(~27/01/03)",
+   "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43655",
+   "company": "에프앤자산평가",
+   "posted_at": "2026-12-22",
+   "deadline": "",
+   "uid": "금융투자협회:43655",
+   "category": "기타 금융사",
    "board": "",
    "closed": false
   },
