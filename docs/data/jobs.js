@@ -1,6 +1,36 @@
 window.JOBS_DATA = {
  "jobs": [
   {
+   "source": "링커리어",
+   "source_id": "373003",
+   "title": "[신한투자증권] 대학생 체험형 인턴사원 공개채용_AI솔루션부",
+   "url": "https://linkareer.com/activity/373003",
+   "company": "신한투자증권",
+   "posted_at": "",
+   "deadline": "2027-01-04",
+   "uid": "링커리어:373003",
+   "category": "증권사",
+   "board": "",
+   "closed": false,
+   "first_seen": "2026-12-23T02:44:23+09:00",
+   "also": []
+  },
+  {
+   "source": "링커리어",
+   "source_id": "372991",
+   "title": "[주택도시보증공사] 2027년 상반기 체험형 청년인턴",
+   "url": "https://linkareer.com/activity/372991",
+   "company": "주택도시보증공사",
+   "posted_at": "",
+   "deadline": "2026-12-31",
+   "uid": "링커리어:372991",
+   "category": "공기업",
+   "board": "",
+   "closed": false,
+   "first_seen": "2026-12-23T02:44:23+09:00",
+   "also": []
+  },
+  {
    "source": "독취사",
    "source_id": "16996348-13408239",
    "title": "[미쓰이스미토모해상화재보험] 체험형 인턴사원 채용 (~01/03)",
@@ -1348,25 +1378,6 @@ window.JOBS_DATA = {
   },
   {
    "source": "링커리어",
-   "source_id": "367957",
-   "title": "[토스플레이스] Direct Sales Associate (~12/15)",
-   "url": "https://linkareer.com/activity/367957",
-   "company": "토스플레이스",
-   "posted_at": "",
-   "deadline": "2026-12-15",
-   "extra": {
-    "org": "토스플레이스",
-    "recruitType": "NORMAL"
-   },
-   "uid": "링커리어:367957",
-   "category": "기타 금융사",
-   "board": "",
-   "closed": false,
-   "first_seen": "2026-12-09T16:11:40+09:00",
-   "also": []
-  },
-  {
-   "source": "링커리어",
    "source_id": "370004",
    "title": "[DB증권] 2026년 업무직 신입 채용연계형 인턴사원 모집",
    "url": "https://linkareer.com/activity/370004",
@@ -1805,26 +1816,6 @@ window.JOBS_DATA = {
      "seen": "2026-12-09T16:11:40+09:00"
     }
    ]
-  },
-  {
-   "source": "독취사",
-   "source_id": "16996348-13396766",
-   "title": "[한국ESG기준원] 책임투자팀 인턴 공개 채용 (~12/15)",
-   "url": "https://cafe.naver.com/ca-fe/cafes/16996348/articles/13396766",
-   "company": "한국ESG기준원",
-   "posted_at": "2026-12-02T11:01+09:00",
-   "deadline": "2026-12-15",
-   "extra": {
-    "board": "[공고] 금융권",
-    "need_intern_word": true,
-    "hint": "금융"
-   },
-   "uid": "독취사:16996348-13396766",
-   "category": "기타 금융사",
-   "board": "[공고] 금융권",
-   "closed": false,
-   "first_seen": "2026-12-09T16:11:40+09:00",
-   "also": []
   },
   {
    "source": "KKB",
@@ -2900,6 +2891,8 @@ window.JOBS_DATA = {
   "청년일경험포털:PG0020397202612090001": "2026-12-22",
   "독취사:16996348-13396853": "2026-12-22",
   "독취사:16996348-13396854": "2026-12-22",
-  "KKB:15279069-655886": "2026-12-22"
+  "KKB:15279069-655886": "2026-12-22",
+  "링커리어:367957": "2026-12-23",
+  "독취사:16996348-13396766": "2026-12-23"
  }
 };
