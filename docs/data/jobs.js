@@ -1,6 +1,21 @@
 window.JOBS_DATA = {
  "jobs": [
   {
+   "source": "금융투자협회",
+   "source_id": "43655",
+   "title": "에프앤자산평가 평가사업본부(주식파생실) 인턴직원 채용(~27/01/03)",
+   "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43655",
+   "company": "에프앤자산평가",
+   "posted_at": "2026-12-22",
+   "deadline": "",
+   "uid": "금융투자협회:43655",
+   "category": "기타 금융사",
+   "board": "",
+   "closed": false,
+   "first_seen": "2026-12-22T15:12:15+09:00",
+   "also": []
+  },
+  {
    "source": "링커리어",
    "source_id": "372806",
    "title": "[NAVER CLOUD] 금융 클라우드 사업기획 및 B2B 마케팅 지원 (체험형 인턴)",
