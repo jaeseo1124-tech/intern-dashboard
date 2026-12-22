@@ -28,7 +28,15 @@ window.JOBS_DATA = {
    "board": "",
    "closed": false,
    "first_seen": "2026-12-22T12:37:14+09:00",
-   "also": []
+   "also": [
+    {
+     "uid": "독취사:16996348-13408006",
+     "source": "독취사",
+     "board": "[공고] 인턴",
+     "url": "https://cafe.naver.com/ca-fe/cafes/16996348/articles/13408006",
+     "seen": "2026-12-22T13:52:40+09:00"
+    }
+   ]
   },
   {
    "source": "링커리어",
