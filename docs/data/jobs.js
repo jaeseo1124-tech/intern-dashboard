@@ -1,6 +1,21 @@
 window.JOBS_DATA = {
  "jobs": [
   {
+   "source": "독취사",
+   "source_id": "16996348-13408239",
+   "title": "[미쓰이스미토모해상화재보험] 체험형 인턴사원 채용 (~01/03)",
+   "url": "https://cafe.naver.com/ca-fe/cafes/16996348/articles/13408239",
+   "company": "미쓰이스미토모해상화재보험",
+   "posted_at": "2026-12-22T15:17+09:00",
+   "deadline": "2027-01-03",
+   "uid": "독취사:16996348-13408239",
+   "category": "기타 금융사",
+   "board": "[공고] 인턴",
+   "closed": false,
+   "first_seen": "2026-12-22T15:46:54+09:00",
+   "also": []
+  },
+  {
    "source": "금융투자협회",
    "source_id": "43655",
    "title": "에프앤자산평가 평가사업본부(주식파생실) 인턴직원 채용(~27/01/03)",
