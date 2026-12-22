@@ -2,6 +2,51 @@ window.JOBS_DATA = {
  "jobs": [
   {
    "source": "링커리어",
+   "source_id": "372806",
+   "title": "[NAVER CLOUD] 금융 클라우드 사업기획 및 B2B 마케팅 지원 (체험형 인턴)",
+   "url": "https://linkareer.com/activity/372806",
+   "company": "NAVER CLOUD",
+   "posted_at": "",
+   "deadline": "2026-12-30",
+   "uid": "링커리어:372806",
+   "category": "기타 금융사",
+   "board": "",
+   "closed": false,
+   "first_seen": "2026-12-22T12:37:14+09:00",
+   "also": []
+  },
+  {
+   "source": "링커리어",
+   "source_id": "372758",
+   "title": "[키움캐피탈] 신입사원 공개채용",
+   "url": "https://linkareer.com/activity/372758",
+   "company": "키움캐피탈",
+   "posted_at": "",
+   "deadline": "2027-01-03",
+   "uid": "링커리어:372758",
+   "category": "기타 금융사",
+   "board": "",
+   "closed": false,
+   "first_seen": "2026-12-22T12:37:14+09:00",
+   "also": []
+  },
+  {
+   "source": "링커리어",
+   "source_id": "372739",
+   "title": "[디웨일] [인턴/채용형] B2B 세일즈컨설턴트 및 사업개발",
+   "url": "https://linkareer.com/activity/372739",
+   "company": "디웨일",
+   "posted_at": "",
+   "deadline": "2027-03-22",
+   "uid": "링커리어:372739",
+   "category": "컨설팅",
+   "board": "",
+   "closed": false,
+   "first_seen": "2026-12-22T12:37:14+09:00",
+   "also": []
+  },
+  {
+   "source": "링커리어",
    "source_id": "372674",
    "title": "[EY한영] 컨설팅부문 DX 컨설팅 인턴",
    "url": "https://linkareer.com/activity/372674",
@@ -28,7 +73,15 @@ window.JOBS_DATA = {
    "board": "",
    "closed": false,
    "first_seen": "2026-12-21T22:30:54+09:00",
-   "also": []
+   "also": [
+    {
+     "uid": "독취사:16996348-13408006",
+     "source": "독취사",
+     "board": "[공고] 인턴",
+     "url": "https://cafe.naver.com/ca-fe/cafes/16996348/articles/13408006",
+     "seen": "2026-12-22T12:37:14+09:00"
+    }
+   ]
   },
   {
    "source": "링커리어",
