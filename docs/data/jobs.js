@@ -1,6 +1,21 @@
 window.JOBS_DATA = {
  "jobs": [
   {
+   "source": "독취사",
+   "source_id": "16996348-13408743",
+   "title": "★[iM뱅크] 2027년 상반기 주니어 인턴(고등학생) 모집 (~01/03)",
+   "url": "https://cafe.naver.com/ca-fe/cafes/16996348/articles/13408743",
+   "company": "iM뱅크",
+   "posted_at": "2026-12-23T12:44+09:00",
+   "deadline": "2027-01-03",
+   "uid": "독취사:16996348-13408743",
+   "category": "은행",
+   "board": "[공고] 인턴",
+   "closed": false,
+   "first_seen": "2026-12-23T12:51:50+09:00",
+   "also": []
+  },
+  {
    "source": "링커리어",
    "source_id": "373080",
    "title": "[ERP컨설팅] 더존비즈온 ERP(Amaranth 10) 구축 컨설턴트 인턴 채용",
