@@ -1,35 +1,22 @@
 {
- "checked_at": "2026-12-22T16:21:22+09:00",
+ "checked_at": "2026-12-23T11:44:01+09:00",
  "sources": {
   "금융투자협회": {
    "ok": true,
    "fetched": 20,
    "matched": 20,
-   "at": "2026-12-22T16:21:22+09:00",
-   "sec": 3.7
+   "at": "2026-12-23T11:44:01+09:00",
+   "sec": 3.1
   },
   "청년일경험포털": {
    "ok": true,
-   "fetched": 35,
+   "fetched": 34,
    "matched": 1,
-   "at": "2026-12-22T16:21:22+09:00",
-   "sec": 3.4
+   "at": "2026-12-23T11:44:01+09:00",
+   "sec": 2.2
   }
  },
  "items": [
-  {
-   "source": "금융투자협회",
-   "source_id": "43358",
-   "title": "[유진자산운용] 대체투자운용본부 부동산투자2팀 인턴 채용 공고(~12/7)",
-   "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43358",
-   "company": "유진자산운용",
-   "posted_at": "2026-12-01",
-   "deadline": "2026-12-07",
-   "uid": "금융투자협회:43358",
-   "category": "운용사",
-   "board": "",
-   "closed": false
-  },
   {
    "source": "금융투자협회",
    "source_id": "43392",
@@ -278,14 +265,27 @@
    "closed": false
   },
   {
+   "source": "금융투자협회",
+   "source_id": "43664",
+   "title": "[와이드크릭자산운용] 투자운용부문 PM&IR팀 전환형인턴 채용공고 (~12/31)",
+   "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43664",
+   "company": "와이드크릭자산운용",
+   "posted_at": "2026-12-23",
+   "deadline": "2026-12-31",
+   "uid": "금융투자협회:43664",
+   "category": "운용사",
+   "board": "",
+   "closed": false
+  },
+  {
    "source": "청년일경험포털",
-   "source_id": "PG0031155202612180001",
-   "title": "[사회참여형](더벤티 경영지원팀) 재무회계직군 청년인턴 14차",
-   "url": "https://yw.work24.go.kr/d/a/prgmDtl/1o6tpqtgWz",
-   "company": "주식회사에스앤씨세인",
-   "posted_at": "2026-12-18",
-   "deadline": "2026-12-22",
-   "uid": "청년일경험포털:PG0031155202612180001",
+   "source_id": "PG0031137202612210004",
+   "title": "(국취연계형) [점촌농협] 경영사무직무 3기 일경험",
+   "url": "https://yw.work24.go.kr/d/a/prgmDtl/20aBQmX8Gc",
+   "company": "점촌농업협동조합",
+   "posted_at": "2026-12-22",
+   "deadline": "2027-01-03",
+   "uid": "청년일경험포털:PG0031137202612210004",
    "category": "기타 금융사",
    "board": "",
    "closed": false
