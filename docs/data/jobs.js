@@ -1,6 +1,21 @@
 window.JOBS_DATA = {
  "jobs": [
   {
+   "source": "링커리어",
+   "source_id": "373114",
+   "title": "[교육코칭그룹 빅링커] 교육 컨설턴트 인턴 채용",
+   "url": "https://linkareer.com/activity/373114",
+   "company": "교육코칭그룹 빅링커",
+   "posted_at": "",
+   "deadline": "2027-03-23",
+   "uid": "링커리어:373114",
+   "category": "컨설팅",
+   "board": "",
+   "closed": false,
+   "first_seen": "2026-12-23T14:01:46+09:00",
+   "also": []
+  },
+  {
    "source": "독취사",
    "source_id": "16996348-13408743",
    "title": "★[iM뱅크] 2027년 상반기 주니어 인턴(고등학생) 모집 (~01/03)",
