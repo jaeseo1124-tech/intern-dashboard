@@ -2,6 +2,66 @@
  "jobs": [
   {
    "source": "링커리어",
+   "source_id": "373080",
+   "title": "[ERP컨설팅] 더존비즈온 ERP(Amaranth 10) 구축 컨설턴트 인턴 채용",
+   "url": "https://linkareer.com/activity/373080",
+   "company": "ERP컨설팅",
+   "posted_at": "",
+   "deadline": "2026-12-31",
+   "uid": "링커리어:373080",
+   "category": "컨설팅",
+   "board": "",
+   "closed": false,
+   "first_seen": "2026-12-23T11:44:37+09:00",
+   "also": []
+  },
+  {
+   "source": "독취사",
+   "source_id": "16996348-13408606",
+   "title": "★총 132명! [주택도시보증공사] 체험형 청년인턴(행정/사무) 채용 (~12/31)",
+   "url": "https://cafe.naver.com/ca-fe/cafes/16996348/articles/13408606",
+   "company": "★총",
+   "posted_at": "2026-12-23T09:14+09:00",
+   "deadline": "2026-12-31",
+   "uid": "독취사:16996348-13408606",
+   "category": "공기업",
+   "board": "[공고] 공기업공사",
+   "closed": false,
+   "first_seen": "2026-12-23T11:44:37+09:00",
+   "also": []
+  },
+  {
+   "source": "금융투자협회",
+   "source_id": "43664",
+   "title": "[와이드크릭자산운용] 투자운용부문 PM&IR팀 전환형인턴 채용공고 (~12/31)",
+   "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43664",
+   "company": "와이드크릭자산운용",
+   "posted_at": "2026-12-23",
+   "deadline": "2026-12-31",
+   "uid": "금융투자협회:43664",
+   "category": "운용사",
+   "board": "",
+   "closed": false,
+   "first_seen": "2026-12-23T11:44:37+09:00",
+   "also": []
+  },
+  {
+   "source": "청년일경험포털",
+   "source_id": "PG0031137202612210004",
+   "title": "(국취연계형) [점촌농협] 경영사무직무 3기 일경험",
+   "url": "https://yw.work24.go.kr/d/a/prgmDtl/20aBQmX8Gc",
+   "company": "점촌농업협동조합",
+   "posted_at": "2026-12-22",
+   "deadline": "2027-01-03",
+   "uid": "청년일경험포털:PG0031137202612210004",
+   "category": "기타 금융사",
+   "board": "",
+   "closed": false,
+   "first_seen": "2026-12-23T11:44:37+09:00",
+   "also": []
+  },
+  {
+   "source": "링커리어",
    "source_id": "373003",
    "title": "[신한투자증권] 대학생 체험형 인턴사원 공개채용_AI솔루션부",
    "url": "https://linkareer.com/activity/373003",
@@ -13,7 +73,22 @@
    "board": "",
    "closed": false,
    "first_seen": "2026-12-23T02:44:23+09:00",
-   "also": []
+   "also": [
+    {
+     "uid": "독취사:16996348-13408665",
+     "source": "독취사",
+     "board": "[공고] 인턴",
+     "url": "https://cafe.naver.com/ca-fe/cafes/16996348/articles/13408665",
+     "seen": "2026-12-23T11:44:37+09:00"
+    },
+    {
+     "uid": "독취사:16996348-13408666",
+     "source": "독취사",
+     "board": "[공고] 금융권",
+     "url": "https://cafe.naver.com/ca-fe/cafes/16996348/articles/13408666",
+     "seen": "2026-12-23T11:44:37+09:00"
+    }
+   ]
   },
   {
    "source": "링커리어",
