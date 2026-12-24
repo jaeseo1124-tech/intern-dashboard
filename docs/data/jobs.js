@@ -2,6 +2,36 @@ window.JOBS_DATA = {
  "jobs": [
   {
    "source": "링커리어",
+   "source_id": "373385",
+   "title": "[EY한영] 컨설팅부문 산업 리서치 인턴",
+   "url": "https://linkareer.com/activity/373385",
+   "company": "EY한영",
+   "posted_at": "",
+   "deadline": "2026-12-29",
+   "uid": "링커리어:373385",
+   "category": "컨설팅",
+   "board": "",
+   "closed": false,
+   "first_seen": "2026-12-24T10:51:46+09:00",
+   "also": []
+  },
+  {
+   "source": "링커리어",
+   "source_id": "373380",
+   "title": "[딜로이트 디지털앤파운드리] AI Strategy&Agent Development 전환형 인턴",
+   "url": "https://linkareer.com/activity/373380",
+   "company": "딜로이트 디지털앤파운드리",
+   "posted_at": "",
+   "deadline": "2027-01-21",
+   "uid": "링커리어:373380",
+   "category": "컨설팅",
+   "board": "",
+   "closed": false,
+   "first_seen": "2026-12-24T10:51:46+09:00",
+   "also": []
+  },
+  {
+   "source": "링커리어",
    "source_id": "373114",
    "title": "[교육코칭그룹 빅링커] 교육 컨설턴트 인턴 채용",
    "url": "https://linkareer.com/activity/373114",
@@ -1702,6 +1732,13 @@ window.JOBS_DATA = {
      "board": "컨설팅/VC/PE 인턴 하이포",
      "url": "https://cafe.naver.com/ca-fe/cafes/18633550/articles/70848",
      "seen": "2026-12-15T18:01:45+09:00"
+    },
+    {
+     "uid": "아이컨 커리어:18633550-70872",
+     "source": "아이컨 커리어",
+     "board": "컨설팅/VC/PE 인턴 하이포",
+     "url": "https://cafe.naver.com/ca-fe/cafes/18633550/articles/70872",
+     "seen": "2026-12-24T10:51:46+09:00"
     }
    ]
   },
