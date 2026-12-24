@@ -2,6 +2,51 @@ window.JOBS_DATA = {
  "jobs": [
   {
    "source": "링커리어",
+   "source_id": "373638",
+   "title": "[한국주택금융공사] 2027년도 상반기 체험형 인턴 채용",
+   "url": "https://linkareer.com/activity/373638",
+   "company": "한국주택금융공사",
+   "posted_at": "",
+   "deadline": "2027-01-08",
+   "uid": "링커리어:373638",
+   "category": "공기업",
+   "board": "",
+   "closed": false,
+   "first_seen": "2026-12-25T00:29:41+09:00",
+   "also": []
+  },
+  {
+   "source": "링커리어",
+   "source_id": "373609",
+   "title": "[카카오뱅크] 모의해킹 및 취약점분석 담당자(Red Team)",
+   "url": "https://linkareer.com/activity/373609",
+   "company": "카카오뱅크",
+   "posted_at": "",
+   "deadline": "2027-01-14",
+   "uid": "링커리어:373609",
+   "category": "은행",
+   "board": "",
+   "closed": false,
+   "first_seen": "2026-12-25T00:29:41+09:00",
+   "also": []
+  },
+  {
+   "source": "아이컨 커리어",
+   "source_id": "18633550-70877",
+   "title": "[해비치호텔앤드리조트] M&A 및 전략 리서치 인턴 채용 (#515)",
+   "url": "https://cafe.naver.com/ca-fe/cafes/18633550/articles/70877",
+   "company": "해비치호텔앤드리조트",
+   "posted_at": "2026-12-24T22:07+09:00",
+   "deadline": "",
+   "uid": "아이컨 커리어:18633550-70877",
+   "category": "컨설팅",
+   "board": "컨설팅/VC/PE 인턴 하이포",
+   "closed": false,
+   "first_seen": "2026-12-25T00:29:41+09:00",
+   "also": []
+  },
+  {
+   "source": "링커리어",
    "source_id": "373529",
    "title": "[삼정회계법인] [Audit] ESG R&A본부 전환형 Intern 공채",
    "url": "https://linkareer.com/activity/373529",
@@ -1113,21 +1158,6 @@ window.JOBS_DATA = {
    "also": []
   },
   {
-   "source": "청년일경험포털",
-   "source_id": "PG0031183202612110001",
-   "title": "[건설근로자공제회 대전지사] 공공행정 일경험 6기",
-   "url": "https://yw.work24.go.kr/d/a/prgmDtl/1GZvVE3TeA",
-   "company": "건설근로자공제회",
-   "posted_at": "2026-12-11",
-   "deadline": "2026-12-17",
-   "uid": "청년일경험포털:PG0031183202612110001",
-   "category": "공기업",
-   "board": "",
-   "closed": false,
-   "first_seen": "2026-12-11T15:06:49+09:00",
-   "also": []
-  },
-  {
    "source": "링커리어",
    "source_id": "370573",
    "title": "[우체국금융개발원] 2027년 1차 공개채용",
@@ -1558,33 +1588,6 @@ window.JOBS_DATA = {
   },
   {
    "source": "링커리어",
-   "source_id": "370004",
-   "title": "[DB증권] 2026년 업무직 신입 채용연계형 인턴사원 모집",
-   "url": "https://linkareer.com/activity/370004",
-   "company": "DB증권",
-   "posted_at": "",
-   "deadline": "2026-12-17",
-   "extra": {
-    "org": "DB증권",
-    "recruitType": "NORMAL"
-   },
-   "uid": "링커리어:370004",
-   "category": "증권사",
-   "board": "",
-   "closed": false,
-   "first_seen": "2026-12-09T16:11:40+09:00",
-   "also": [
-    {
-     "uid": "독취사:16996348-13401273",
-     "source": "독취사",
-     "board": "[공고] 인턴",
-     "url": "https://cafe.naver.com/ca-fe/cafes/16996348/articles/13401273",
-     "seen": "2026-12-09T16:11:40+09:00"
-    }
-   ]
-  },
-  {
-   "source": "링커리어",
    "source_id": "369992",
    "title": "[삼일회계법인] [삼일피더블유씨엑셀러레이션센터] 삼일회계법인 자회사 회계·세무·급여·자금 BPO 지원 인턴 채용 (3개월)",
    "url": "https://linkareer.com/activity/369992",
@@ -1953,25 +1956,6 @@ window.JOBS_DATA = {
    },
    "uid": "링커리어:369506",
    "category": "컨설팅",
-   "board": "",
-   "closed": false,
-   "first_seen": "2026-12-09T16:11:40+09:00",
-   "also": []
-  },
-  {
-   "source": "청년일경험포털",
-   "source_id": "PG0031137202612040005",
-   "title": "(훈련연계형) [점촌농협] 경영사무직무 3기 일경험",
-   "url": "https://yw.work24.go.kr/d/a/prgmDtl/13Hf4vXthd",
-   "company": "점촌농업협동조합",
-   "posted_at": "2026-12-04",
-   "deadline": "2026-12-17",
-   "extra": {
-    "job": "경영·사무",
-    "region": "경북"
-   },
-   "uid": "청년일경험포털:PG0031137202612040005",
-   "category": "기타 금융사",
    "board": "",
    "closed": false,
    "first_seen": "2026-12-09T16:11:40+09:00",
@@ -3055,6 +3039,10 @@ window.JOBS_DATA = {
   "링커리어:367957": "2026-12-23",
   "독취사:16996348-13396766": "2026-12-23",
   "독취사:16996348-13396892": "2026-12-24",
-  "독취사:16996348-13396890": "2026-12-24"
+  "독취사:16996348-13396890": "2026-12-24",
+  "청년일경험포털:PG0031183202612110001": "2026-12-25",
+  "링커리어:370004": "2026-12-25",
+  "독취사:16996348-13401273": "2026-12-25",
+  "청년일경험포털:PG0031137202612040005": "2026-12-25"
  }
 };
