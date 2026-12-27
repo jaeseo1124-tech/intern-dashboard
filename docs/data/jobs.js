@@ -1,6 +1,21 @@
 window.JOBS_DATA = {
  "jobs": [
   {
+   "source": "한국벤처캐피탈협회",
+   "source_id": "3463",
+   "title": "[JB인베스트먼트] 경영지원본부( 인턴 ) 채용 공고",
+   "url": "https://www.kvca.or.kr/Program/user_board/listbody.html?a_gb=board&a_cd=7&a_item=0&sm=3_2&type=R&po_no=3463",
+   "company": "JB인베스트먼트",
+   "posted_at": "2026-12-28",
+   "deadline": "",
+   "uid": "한국벤처캐피탈협회:3463",
+   "category": "PE/VC",
+   "board": "",
+   "closed": false,
+   "first_seen": "2026-12-28T04:12:58+09:00",
+   "also": []
+  },
+  {
    "source": "아이컨 커리어",
    "source_id": "18633550-70879",
    "title": "[BCG] 신규 프로젝트 SR 채용 공고 (#517)",
@@ -791,36 +806,6 @@ window.JOBS_DATA = {
   },
   {
    "source": "링커리어",
-   "source_id": "371551",
-   "title": "[MG캐피탈] 2027년 채용 연계형 인턴 채용공고",
-   "url": "https://linkareer.com/activity/371551",
-   "company": "MG캐피탈",
-   "posted_at": "",
-   "deadline": "2026-12-20",
-   "uid": "링커리어:371551",
-   "category": "기타 금융사",
-   "board": "",
-   "closed": false,
-   "first_seen": "2026-12-16T15:02:04+09:00",
-   "also": [
-    {
-     "uid": "독취사:16996348-13405103",
-     "source": "독취사",
-     "board": "[공고] 인턴",
-     "url": "https://cafe.naver.com/ca-fe/cafes/16996348/articles/13405103",
-     "seen": "2026-12-16T15:02:04+09:00"
-    },
-    {
-     "uid": "독취사:16996348-13405102",
-     "source": "독취사",
-     "board": "[공고] 금융권",
-     "url": "https://cafe.naver.com/ca-fe/cafes/16996348/articles/13405102",
-     "seen": "2026-12-16T15:02:04+09:00"
-    }
-   ]
-  },
-  {
-   "source": "링커리어",
    "source_id": "371483",
    "title": "[EY한영] 금융감사부문 보험계리직군 인턴",
    "url": "https://linkareer.com/activity/371483",
@@ -948,36 +933,6 @@ window.JOBS_DATA = {
    "also": []
   },
   {
-   "source": "청년일경험포털",
-   "source_id": "PG0031231202612150001",
-   "title": "[당감2동새마을금고(본점) 2기] 경영사무 일경험 프로그램",
-   "url": "https://yw.work24.go.kr/d/a/prgmDtl/1rvXvIpPie",
-   "company": "당감2동새마을금고",
-   "posted_at": "2026-12-15",
-   "deadline": "2026-12-20",
-   "uid": "청년일경험포털:PG0031231202612150001",
-   "category": "기타 금융사",
-   "board": "",
-   "closed": false,
-   "first_seen": "2026-12-15T13:23:38+09:00",
-   "also": []
-  },
-  {
-   "source": "청년일경험포털",
-   "source_id": "PG0031231202612150002",
-   "title": "[당감2동새마을금고(제1지점) 2기] 경영사무 일경험 프로그램",
-   "url": "https://yw.work24.go.kr/d/a/prgmDtl/1rvXvHOSda",
-   "company": "당감2동새마을금고",
-   "posted_at": "2026-12-15",
-   "deadline": "2026-12-20",
-   "uid": "청년일경험포털:PG0031231202612150002",
-   "category": "기타 금융사",
-   "board": "",
-   "closed": false,
-   "first_seen": "2026-12-15T13:23:38+09:00",
-   "also": []
-  },
-  {
    "source": "한국벤처캐피탈협회",
    "source_id": "3454",
    "title": "에스브이인베스트먼트(주) 바이오∙헬스케어실 투자심사 인턴 채용",
@@ -1005,21 +960,6 @@ window.JOBS_DATA = {
    "board": "",
    "closed": false,
    "first_seen": "2026-12-15T11:36:27+09:00",
-   "also": []
-  },
-  {
-   "source": "링커리어",
-   "source_id": "371174",
-   "title": "[에이비엘생명보험] 선임계리사지원팀/계리분석팀 인턴채용",
-   "url": "https://linkareer.com/activity/371174",
-   "company": "에이비엘생명보험",
-   "posted_at": "",
-   "deadline": "2026-12-20",
-   "uid": "링커리어:371174",
-   "category": "기타 금융사",
-   "board": "",
-   "closed": false,
-   "first_seen": "2026-12-15T00:00:20+09:00",
    "also": []
   },
   {
@@ -1069,21 +1009,6 @@ window.JOBS_DATA = {
   },
   {
    "source": "금융투자협회",
-   "source_id": "43538",
-   "title": "[씨앗자산운용] 자산운용본부 주식운용팀 채용연계형 인턴 모집 (~12/20)",
-   "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43538",
-   "company": "씨앗자산운용",
-   "posted_at": "2026-12-14",
-   "deadline": "2026-12-20",
-   "uid": "금융투자협회:43538",
-   "category": "운용사",
-   "board": "",
-   "closed": false,
-   "first_seen": "2026-12-14T11:57:20+09:00",
-   "also": []
-  },
-  {
-   "source": "금융투자협회",
    "source_id": "43540",
    "title": "[한국자산평가][지수사업본부] 경력 및 신입(인턴)직원 채용 공고",
    "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43540",
@@ -1107,21 +1032,6 @@ window.JOBS_DATA = {
    "deadline": "",
    "uid": "금융투자협회:43521",
    "category": "운용사",
-   "board": "",
-   "closed": false,
-   "first_seen": "2026-12-12T14:21:43+09:00",
-   "also": []
-  },
-  {
-   "source": "청년일경험포털",
-   "source_id": "PG0020393202612110005",
-   "title": "[씨이경영컨설팅] POS활용 AX로 소상공인 마케팅 역량강화",
-   "url": "https://yw.work24.go.kr/d/a/prgmDtl/11xGP1XTkq",
-   "company": "주식회사 씨이경영컨설팅",
-   "posted_at": "2026-12-11",
-   "deadline": "2026-12-20",
-   "uid": "청년일경험포털:PG0020393202612110005",
-   "category": "컨설팅",
    "board": "",
    "closed": false,
    "first_seen": "2026-12-12T14:21:43+09:00",
@@ -1198,21 +1108,6 @@ window.JOBS_DATA = {
    "uid": "링커리어:370469",
    "category": "기타 금융사",
    "board": "",
-   "closed": false,
-   "first_seen": "2026-12-10T19:50:39+09:00",
-   "also": []
-  },
-  {
-   "source": "독취사",
-   "source_id": "16996348-13402024",
-   "title": "[KIDB자금중개] 자금시장본부 Back Office 채용연계형 인턴 채용 (~12/20)",
-   "url": "https://cafe.naver.com/ca-fe/cafes/16996348/articles/13402024",
-   "company": "KIDB자금중개",
-   "posted_at": "2026-12-10T11:57+09:00",
-   "deadline": "2026-12-20",
-   "uid": "독취사:16996348-13402024",
-   "category": "기타 금융사",
-   "board": "[공고] 금융권",
    "closed": false,
    "first_seen": "2026-12-10T19:50:39+09:00",
    "also": []
@@ -1476,24 +1371,6 @@ window.JOBS_DATA = {
    "also": []
   },
   {
-   "source": "금융투자협회",
-   "source_id": "43134",
-   "title": "[카디안자산운용] 주식운용본부 인턴 채용 (2027년 상반기)",
-   "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43134",
-   "company": "카디안자산운용",
-   "posted_at": "2026-11-13",
-   "deadline": "",
-   "extra": {
-    "hint": "금융"
-   },
-   "uid": "금융투자협회:43134",
-   "category": "운용사",
-   "board": "",
-   "closed": false,
-   "first_seen": "2026-12-09T16:11:40+09:00",
-   "also": []
-  },
-  {
    "source": "한국벤처캐피탈협회",
    "source_id": "3445",
    "title": "[안다아시아벤처스] 관리 부문( 인턴 ) 채용 공고",
@@ -1531,44 +1408,6 @@ window.JOBS_DATA = {
   },
   {
    "source": "링커리어",
-   "source_id": "370215",
-   "title": "[다날] 금융·투자 분석 인턴 채용 (6개월)",
-   "url": "https://linkareer.com/activity/370215",
-   "company": "다날",
-   "posted_at": "",
-   "deadline": "2026-12-20",
-   "extra": {
-    "org": "다날",
-    "recruitType": "NORMAL"
-   },
-   "uid": "링커리어:370215",
-   "category": "기타 금융사",
-   "board": "",
-   "closed": false,
-   "first_seen": "2026-12-09T16:11:40+09:00",
-   "also": []
-  },
-  {
-   "source": "링커리어",
-   "source_id": "370179",
-   "title": "[인터브랜드] 2027 상반기 Strategy Consulting 인턴",
-   "url": "https://linkareer.com/activity/370179",
-   "company": "인터브랜드",
-   "posted_at": "",
-   "deadline": "2026-12-20",
-   "extra": {
-    "org": "인터브랜드 (주)",
-    "recruitType": "NORMAL"
-   },
-   "uid": "링커리어:370179",
-   "category": "컨설팅",
-   "board": "",
-   "closed": false,
-   "first_seen": "2026-12-09T16:11:40+09:00",
-   "also": []
-  },
-  {
-   "source": "링커리어",
    "source_id": "370104",
    "title": "[채널코퍼레이션] AX Consultant 전환형 인턴 채용",
    "url": "https://linkareer.com/activity/370104",
@@ -1599,25 +1438,6 @@ window.JOBS_DATA = {
     "recruitType": "ASAP"
    },
    "uid": "링커리어:369992",
-   "category": "기타 금융사",
-   "board": "",
-   "closed": false,
-   "first_seen": "2026-12-09T16:11:40+09:00",
-   "also": []
-  },
-  {
-   "source": "링커리어",
-   "source_id": "369982",
-   "title": "[손해보험협회] 2027년 상반기 신입직원 채용",
-   "url": "https://linkareer.com/activity/369982",
-   "company": "손해보험협회",
-   "posted_at": "",
-   "deadline": "2026-12-20",
-   "extra": {
-    "org": "손해보험협회",
-    "recruitType": "NORMAL"
-   },
-   "uid": "링커리어:369982",
    "category": "기타 금융사",
    "board": "",
    "closed": false,
@@ -1804,63 +1624,6 @@ window.JOBS_DATA = {
    },
    "uid": "링커리어:369924",
    "category": "컨설팅",
-   "board": "",
-   "closed": false,
-   "first_seen": "2026-12-09T16:11:40+09:00",
-   "also": []
-  },
-  {
-   "source": "링커리어",
-   "source_id": "369868",
-   "title": "[카카오페이] [어시스턴트] 해외 결제 마케팅 업무 지원",
-   "url": "https://linkareer.com/activity/369868",
-   "company": "카카오페이",
-   "posted_at": "",
-   "deadline": "2026-12-20",
-   "extra": {
-    "org": "카카오페이",
-    "recruitType": "NORMAL"
-   },
-   "uid": "링커리어:369868",
-   "category": "기타 금융사",
-   "board": "",
-   "closed": false,
-   "first_seen": "2026-12-09T16:11:40+09:00",
-   "also": []
-  },
-  {
-   "source": "링커리어",
-   "source_id": "369862",
-   "title": "[카카오페이] [어시스턴트] 브랜드 마케팅 업무 지원",
-   "url": "https://linkareer.com/activity/369862",
-   "company": "카카오페이",
-   "posted_at": "",
-   "deadline": "2026-12-20",
-   "extra": {
-    "org": "카카오페이",
-    "recruitType": "NORMAL"
-   },
-   "uid": "링커리어:369862",
-   "category": "기타 금융사",
-   "board": "",
-   "closed": false,
-   "first_seen": "2026-12-09T16:11:40+09:00",
-   "also": []
-  },
-  {
-   "source": "링커리어",
-   "source_id": "369861",
-   "title": "[카카오페이] [어시스턴트] 대출 서비스 운영 지원",
-   "url": "https://linkareer.com/activity/369861",
-   "company": "카카오페이",
-   "posted_at": "",
-   "deadline": "2026-12-20",
-   "extra": {
-    "org": "카카오페이",
-    "recruitType": "NORMAL"
-   },
-   "uid": "링커리어:369861",
-   "category": "기타 금융사",
    "board": "",
    "closed": false,
    "first_seen": "2026-12-09T16:11:40+09:00",
@@ -3006,6 +2769,22 @@ window.JOBS_DATA = {
   "청년일경험포털:PG0031137202612040005": "2026-12-25",
   "금융투자협회:43517": "2026-12-26",
   "KKB:15279069-654632": "2026-12-27",
-  "KKB:15279069-654627": "2026-12-27"
+  "KKB:15279069-654627": "2026-12-27",
+  "링커리어:371551": "2026-12-28",
+  "독취사:16996348-13405103": "2026-12-28",
+  "독취사:16996348-13405102": "2026-12-28",
+  "청년일경험포털:PG0031231202612150001": "2026-12-28",
+  "청년일경험포털:PG0031231202612150002": "2026-12-28",
+  "링커리어:371174": "2026-12-28",
+  "금융투자협회:43538": "2026-12-28",
+  "청년일경험포털:PG0020393202612110005": "2026-12-28",
+  "독취사:16996348-13402024": "2026-12-28",
+  "금융투자협회:43134": "2026-12-28",
+  "링커리어:370215": "2026-12-28",
+  "링커리어:370179": "2026-12-28",
+  "링커리어:369982": "2026-12-28",
+  "링커리어:369868": "2026-12-28",
+  "링커리어:369862": "2026-12-28",
+  "링커리어:369861": "2026-12-28"
  }
 };
