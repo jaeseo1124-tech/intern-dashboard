@@ -1,6 +1,21 @@
 {
  "jobs": [
   {
+   "source": "아이컨 커리어",
+   "source_id": "18633550-70882",
+   "title": "[Alsemy] 전략기획 인턴 채용 공고 (#526)",
+   "url": "https://cafe.naver.com/ca-fe/cafes/18633550/articles/70882",
+   "company": "Alsemy",
+   "posted_at": "2026-12-28T20:22+09:00",
+   "deadline": "",
+   "uid": "아이컨 커리어:18633550-70882",
+   "category": "컨설팅",
+   "board": "컨설팅/VC/PE 인턴 하이포",
+   "closed": false,
+   "first_seen": "2026-12-29T05:54:08+09:00",
+   "also": []
+  },
+  {
    "source": "링커리어",
    "source_id": "373905",
    "title": "[딜로이트 안진회계법인] 세무자문부문 JSG 인턴직",
@@ -862,36 +877,6 @@
    "board": "금융권 알바(인턴)",
    "closed": false,
    "first_seen": "2026-12-16T15:31:48+09:00",
-   "also": []
-  },
-  {
-   "source": "링커리어",
-   "source_id": "371483",
-   "title": "[EY한영] 금융감사부문 보험계리직군 인턴",
-   "url": "https://linkareer.com/activity/371483",
-   "company": "EY한영",
-   "posted_at": "",
-   "deadline": "2026-12-21",
-   "uid": "링커리어:371483",
-   "category": "기타 금융사",
-   "board": "",
-   "closed": false,
-   "first_seen": "2026-12-16T00:01:47+09:00",
-   "also": []
-  },
-  {
-   "source": "링커리어",
-   "source_id": "371481",
-   "title": "[EY한영] 컨설팅부문 Digital 컨설팅 인턴",
-   "url": "https://linkareer.com/activity/371481",
-   "company": "EY한영",
-   "posted_at": "",
-   "deadline": "2026-12-21",
-   "uid": "링커리어:371481",
-   "category": "컨설팅",
-   "board": "",
-   "closed": false,
-   "first_seen": "2026-12-16T00:01:47+09:00",
    "also": []
   },
   {
@@ -2845,6 +2830,8 @@
   "링커리어:369982": "2026-12-28",
   "링커리어:369868": "2026-12-28",
   "링커리어:369862": "2026-12-28",
-  "링커리어:369861": "2026-12-28"
+  "링커리어:369861": "2026-12-28",
+  "링커리어:371483": "2026-12-29",
+  "링커리어:371481": "2026-12-29"
  }
 }
