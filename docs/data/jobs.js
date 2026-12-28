@@ -1,6 +1,51 @@
 window.JOBS_DATA = {
  "jobs": [
   {
+   "source": "링커리어",
+   "source_id": "373837",
+   "title": "[업스테이지] Strategy & Operation Internship (정규직 전환형)",
+   "url": "https://linkareer.com/activity/373837",
+   "company": "업스테이지",
+   "posted_at": "",
+   "deadline": "2027-03-28",
+   "uid": "링커리어:373837",
+   "category": "컨설팅",
+   "board": "",
+   "closed": false,
+   "first_seen": "2026-12-28T11:31:41+09:00",
+   "also": []
+  },
+  {
+   "source": "독취사",
+   "source_id": "16996348-13410413",
+   "title": "★총 185명! [한국주택금융공사] 2027년도 상반기 체험형 인턴 채용 (~01/08)",
+   "url": "https://cafe.naver.com/ca-fe/cafes/16996348/articles/13410413",
+   "company": "★총",
+   "posted_at": "2026-12-28T09:07+09:00",
+   "deadline": "2027-01-08",
+   "uid": "독취사:16996348-13410413",
+   "category": "공기업",
+   "board": "[공고] 공기업공사",
+   "closed": false,
+   "first_seen": "2026-12-28T11:31:41+09:00",
+   "also": []
+  },
+  {
+   "source": "아이컨 커리어",
+   "source_id": "18633550-70880",
+   "title": "PwC컨설팅 RA 채용 공고 (ASAP) (#522)",
+   "url": "https://cafe.naver.com/ca-fe/cafes/18633550/articles/70880",
+   "company": "PwC컨설팅",
+   "posted_at": "2026-12-28T10:17+09:00",
+   "deadline": "",
+   "uid": "아이컨 커리어:18633550-70880",
+   "category": "컨설팅",
+   "board": "컨설팅/VC/PE 인턴 하이포",
+   "closed": false,
+   "first_seen": "2026-12-28T11:31:41+09:00",
+   "also": []
+  },
+  {
    "source": "한국벤처캐피탈협회",
    "source_id": "3463",
    "title": "[JB인베스트먼트] 경영지원본부( 인턴 ) 채용 공고",
