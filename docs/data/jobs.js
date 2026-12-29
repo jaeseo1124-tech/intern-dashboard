@@ -1,6 +1,21 @@
 window.JOBS_DATA = {
  "jobs": [
   {
+   "source": "링커리어",
+   "source_id": "374137",
+   "title": "[카카오뱅크] 청소년 서비스 기획 어시스턴트 (체험형 인턴)",
+   "url": "https://linkareer.com/activity/374137",
+   "company": "카카오뱅크",
+   "posted_at": "",
+   "deadline": "2027-01-11",
+   "uid": "링커리어:374137",
+   "category": "은행",
+   "board": "",
+   "closed": false,
+   "first_seen": "2026-12-29T12:22:13+09:00",
+   "also": []
+  },
+  {
    "source": "아이컨 커리어",
    "source_id": "18633550-70882",
    "title": "[Alsemy] 전략기획 인턴 채용 공고 (#526)",
