@@ -2,6 +2,21 @@ window.JOBS_DATA = {
  "jobs": [
   {
    "source": "링커리어",
+   "source_id": "374392",
+   "title": "[EY한영] 감사부문 ESG 경영 컨설턴트 인턴",
+   "url": "https://linkareer.com/activity/374392",
+   "company": "EY한영",
+   "posted_at": "",
+   "deadline": "2027-01-05",
+   "uid": "링커리어:374392",
+   "category": "컨설팅",
+   "board": "",
+   "closed": false,
+   "first_seen": "2026-12-30T03:58:55+09:00",
+   "also": []
+  },
+  {
+   "source": "링커리어",
    "source_id": "374336",
    "title": "[하나자산운용] 펀드오퍼레이션(운용지원) 채용 (인턴, 육아휴직 대체)",
    "url": "https://linkareer.com/activity/374336",
@@ -656,21 +671,6 @@ window.JOBS_DATA = {
    "deadline": "",
    "uid": "금융투자협회:43603",
    "category": "증권사",
-   "board": "",
-   "closed": false,
-   "first_seen": "2026-12-21T10:38:37+09:00",
-   "also": []
-  },
-  {
-   "source": "청년일경험포털",
-   "source_id": "PG0031155202612180001",
-   "title": "[사회참여형](더벤티 경영지원팀) 재무회계직군 청년인턴 14차",
-   "url": "https://yw.work24.go.kr/d/a/prgmDtl/1o6tpqtgWz",
-   "company": "주식회사에스앤씨세인",
-   "posted_at": "2026-12-18",
-   "deadline": "2026-12-22",
-   "uid": "청년일경험포털:PG0031155202612180001",
-   "category": "기타 금융사",
    "board": "",
    "closed": false,
    "first_seen": "2026-12-21T10:38:37+09:00",
@@ -2862,6 +2862,7 @@ window.JOBS_DATA = {
   "링커리어:369862": "2026-12-28",
   "링커리어:369861": "2026-12-28",
   "링커리어:371483": "2026-12-29",
-  "링커리어:371481": "2026-12-29"
+  "링커리어:371481": "2026-12-29",
+  "청년일경험포털:PG0031155202612180001": "2026-12-30"
  }
 };
