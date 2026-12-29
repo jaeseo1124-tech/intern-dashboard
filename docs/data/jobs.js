@@ -2,6 +2,21 @@ window.JOBS_DATA = {
  "jobs": [
   {
    "source": "링커리어",
+   "source_id": "374336",
+   "title": "[하나자산운용] 펀드오퍼레이션(운용지원) 채용 (인턴, 육아휴직 대체)",
+   "url": "https://linkareer.com/activity/374336",
+   "company": "하나자산운용",
+   "posted_at": "",
+   "deadline": "2027-01-10",
+   "uid": "링커리어:374336",
+   "category": "운용사",
+   "board": "",
+   "closed": false,
+   "first_seen": "2026-12-29T20:24:12+09:00",
+   "also": []
+  },
+  {
+   "source": "링커리어",
    "source_id": "374137",
    "title": "[카카오뱅크] 청소년 서비스 기획 어시스턴트 (체험형 인턴)",
    "url": "https://linkareer.com/activity/374137",
