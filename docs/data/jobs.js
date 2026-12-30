@@ -827,21 +827,6 @@ window.JOBS_DATA = {
    "also": []
   },
   {
-   "source": "독취사",
-   "source_id": "16996348-13406323",
-   "title": "★총 70명! [건강보험심사평가원] 체험형 인턴 신입(장애인) 채용 (~12/23)",
-   "url": "https://cafe.naver.com/ca-fe/cafes/16996348/articles/13406323",
-   "company": "★총",
-   "posted_at": "2026-12-18T11:51+09:00",
-   "deadline": "2026-12-23",
-   "uid": "독취사:16996348-13406323",
-   "category": "기타 금융사",
-   "board": "[공고] 공기업공사",
-   "closed": false,
-   "first_seen": "2026-12-18T16:22:47+09:00",
-   "also": []
-  },
-  {
    "source": "KKB",
    "source_id": "15279069-656752",
    "title": "[안다자산운용] 주식운용본부 인턴 채용공고",
@@ -1125,21 +1110,6 @@ window.JOBS_DATA = {
    "board": "",
    "closed": false,
    "first_seen": "2026-12-14T16:44:27+09:00",
-   "also": []
-  },
-  {
-   "source": "링커리어",
-   "source_id": "371050",
-   "title": "[카카오뱅크] 브랜드 디자인 어시스턴트 (체험형 인턴)",
-   "url": "https://linkareer.com/activity/371050",
-   "company": "카카오뱅크",
-   "posted_at": "",
-   "deadline": "2026-12-23",
-   "uid": "링커리어:371050",
-   "category": "은행",
-   "board": "",
-   "closed": false,
-   "first_seen": "2026-12-14T14:34:27+09:00",
    "also": []
   },
   {
@@ -2793,26 +2763,6 @@ window.JOBS_DATA = {
    "closed": false,
    "first_seen": "2026-12-09T16:11:40+09:00",
    "also": []
-  },
-  {
-   "source": "아이컨 커리어",
-   "source_id": "18633550-70726",
-   "title": "PwC컨설팅 금융사 프로젝트 RA (#409)",
-   "url": "https://cafe.naver.com/ca-fe/cafes/18633550/articles/70726",
-   "company": "PwC컨설팅",
-   "posted_at": "2026-11-16T18:56+09:00",
-   "deadline": "",
-   "extra": {
-    "board": "컨설팅/VC/PE 인턴 하이포",
-    "need_intern_word": false,
-    "hint": "컨설팅"
-   },
-   "uid": "아이컨 커리어:18633550-70726",
-   "category": "컨설팅",
-   "board": "컨설팅/VC/PE 인턴 하이포",
-   "closed": false,
-   "first_seen": "2026-12-09T16:11:40+09:00",
-   "also": []
   }
  ],
  "archived": {
@@ -2938,6 +2888,9 @@ window.JOBS_DATA = {
   "링커리어:369861": "2026-12-28",
   "링커리어:371483": "2026-12-29",
   "링커리어:371481": "2026-12-29",
-  "청년일경험포털:PG0031155202612180001": "2026-12-30"
+  "청년일경험포털:PG0031155202612180001": "2026-12-30",
+  "독취사:16996348-13406323": "2026-12-31",
+  "링커리어:371050": "2026-12-31",
+  "아이컨 커리어:18633550-70726": "2026-12-31"
  }
 };
