@@ -1,6 +1,21 @@
 {
  "jobs": [
   {
+   "source": "독취사",
+   "source_id": "16996348-13404642",
+   "title": "[카카오뱅크] 인사운영(HRM) 어시스턴트 (체험형 인턴) (~12/28)",
+   "url": "https://cafe.naver.com/ca-fe/cafes/16996348/articles/13404642",
+   "company": "카카오뱅크",
+   "posted_at": "2026-12-15T15:47+09:00",
+   "deadline": "2027-12-28",
+   "uid": "독취사:16996348-13404642",
+   "category": "은행",
+   "board": "[공고] 인턴",
+   "closed": false,
+   "first_seen": "2027-01-01T01:41:35+09:00",
+   "also": []
+  },
+  {
    "source": "링커리어",
    "source_id": "374644",
    "title": "[카카오페이] [어시스턴트] 보험 서비스 운영 지원",
@@ -722,21 +737,6 @@
    ]
   },
   {
-   "source": "KKB",
-   "source_id": "15279069-656802",
-   "title": "[한국투자신탁운용] ﻿WM담당 파트타이머 채용공고(~12/24)",
-   "url": "https://cafe.naver.com/ca-fe/cafes/15279069/articles/656802",
-   "company": "한국투자신탁운용",
-   "posted_at": "2026-12-21T10:47+09:00",
-   "deadline": "2026-12-24",
-   "uid": "KKB:15279069-656802",
-   "category": "운용사",
-   "board": "금융권 알바(인턴)",
-   "closed": false,
-   "first_seen": "2026-12-21T11:12:00+09:00",
-   "also": []
-  },
-  {
    "source": "금융투자협회",
    "source_id": "43603",
    "title": "[부국증권] 금융투자솔루션부 신입직원(인턴) 채용 공고",
@@ -1053,21 +1053,6 @@
    ]
   },
   {
-   "source": "링커리어",
-   "source_id": "371269",
-   "title": "[삼일회계법인] 글로벌 섹터(Global Sector) 업무 인턴 채용",
-   "url": "https://linkareer.com/activity/371269",
-   "company": "삼일회계법인",
-   "posted_at": "",
-   "deadline": "2026-12-24",
-   "uid": "링커리어:371269",
-   "category": "기타 금융사",
-   "board": "",
-   "closed": false,
-   "first_seen": "2026-12-15T13:23:38+09:00",
-   "also": []
-  },
-  {
    "source": "한국벤처캐피탈협회",
    "source_id": "3454",
    "title": "에스브이인베스트먼트(주) 바이오∙헬스케어실 투자심사 인턴 채용",
@@ -1185,21 +1170,6 @@
    "board": "",
    "closed": false,
    "first_seen": "2026-12-11T15:06:49+09:00",
-   "also": []
-  },
-  {
-   "source": "링커리어",
-   "source_id": "370573",
-   "title": "[우체국금융개발원] 2027년 1차 공개채용",
-   "url": "https://linkareer.com/activity/370573",
-   "company": "우체국금융개발원",
-   "posted_at": "",
-   "deadline": "2026-12-24",
-   "uid": "링커리어:370573",
-   "category": "공기업",
-   "board": "",
-   "closed": false,
-   "first_seen": "2026-12-10T22:01:50+09:00",
    "also": []
   },
   {
@@ -2005,26 +1975,6 @@
    "also": []
   },
   {
-   "source": "KKB",
-   "source_id": "15279069-654988",
-   "title": "IMM인베스트먼트 펀드운용본부 VC 사무보조 아르바이트 채용 (ASAP)",
-   "url": "https://cafe.naver.com/ca-fe/cafes/15279069/articles/654988",
-   "company": "IMM인베스트먼트",
-   "posted_at": "2026-11-17T09:43+09:00",
-   "deadline": "",
-   "extra": {
-    "board": "금융권 알바(인턴)",
-    "need_intern_word": false,
-    "hint": "금융"
-   },
-   "uid": "KKB:15279069-654988",
-   "category": "PE/VC",
-   "board": "금융권 알바(인턴)",
-   "closed": false,
-   "first_seen": "2026-12-09T16:11:40+09:00",
-   "also": []
-  },
-  {
    "source": "아이컨 커리어",
    "source_id": "18633550-70817",
    "title": "삼정KPMG Strategy Group – RA 모집 (#479)",
@@ -2643,126 +2593,6 @@
    "closed": false,
    "first_seen": "2026-12-09T16:11:40+09:00",
    "also": []
-  },
-  {
-   "source": "아이컨 커리어",
-   "source_id": "18633550-70736",
-   "title": "PwC컨설팅 금융사 프로젝트 RA (#416)",
-   "url": "https://cafe.naver.com/ca-fe/cafes/18633550/articles/70736",
-   "company": "PwC컨설팅",
-   "posted_at": "2026-11-17T17:34+09:00",
-   "deadline": "",
-   "extra": {
-    "board": "컨설팅/VC/PE 인턴 하이포",
-    "need_intern_word": false,
-    "hint": "컨설팅"
-   },
-   "uid": "아이컨 커리어:18633550-70736",
-   "category": "컨설팅",
-   "board": "컨설팅/VC/PE 인턴 하이포",
-   "closed": false,
-   "first_seen": "2026-12-09T16:11:40+09:00",
-   "also": []
-  },
-  {
-   "source": "아이컨 커리어",
-   "source_id": "18633550-70732",
-   "title": "[에스코어] 글로벌 전자 닷컴 GEO 통합분석 프로젝트 RA모집 (#414)",
-   "url": "https://cafe.naver.com/ca-fe/cafes/18633550/articles/70732",
-   "company": "에스코어",
-   "posted_at": "2026-11-17T17:04+09:00",
-   "deadline": "",
-   "extra": {
-    "board": "컨설팅/VC/PE 인턴 하이포",
-    "need_intern_word": false,
-    "hint": "컨설팅"
-   },
-   "uid": "아이컨 커리어:18633550-70732",
-   "category": "컨설팅",
-   "board": "컨설팅/VC/PE 인턴 하이포",
-   "closed": false,
-   "first_seen": "2026-12-09T16:11:40+09:00",
-   "also": []
-  },
-  {
-   "source": "아이컨 커리어",
-   "source_id": "18633550-70730",
-   "title": "[Bain & Company] Team-based ACT 모집 공고 - 11/19 ~ 2027/01/29 (Case B) (#413)",
-   "url": "https://cafe.naver.com/ca-fe/cafes/18633550/articles/70730",
-   "company": "Bain & Company",
-   "posted_at": "2026-11-17T14:16+09:00",
-   "deadline": "",
-   "extra": {
-    "board": "컨설팅/VC/PE 인턴 하이포",
-    "need_intern_word": false,
-    "hint": "컨설팅"
-   },
-   "uid": "아이컨 커리어:18633550-70730",
-   "category": "컨설팅",
-   "board": "컨설팅/VC/PE 인턴 하이포",
-   "closed": false,
-   "first_seen": "2026-12-09T16:11:40+09:00",
-   "also": []
-  },
-  {
-   "source": "아이컨 커리어",
-   "source_id": "18633550-70729",
-   "title": "[PwC컨설팅] 부동산 시세 산출 모형 개발 프로젝트 RA 채용(ASAP) (#412)",
-   "url": "https://cafe.naver.com/ca-fe/cafes/18633550/articles/70729",
-   "company": "PwC컨설팅",
-   "posted_at": "2026-11-17T14:15+09:00",
-   "deadline": "",
-   "extra": {
-    "board": "컨설팅/VC/PE 인턴 하이포",
-    "need_intern_word": false,
-    "hint": "컨설팅"
-   },
-   "uid": "아이컨 커리어:18633550-70729",
-   "category": "컨설팅",
-   "board": "컨설팅/VC/PE 인턴 하이포",
-   "closed": false,
-   "first_seen": "2026-12-09T16:11:40+09:00",
-   "also": []
-  },
-  {
-   "source": "아이컨 커리어",
-   "source_id": "18633550-70728",
-   "title": "[BCG] SR 채용 공고 (사이버보안/AI) (#411)",
-   "url": "https://cafe.naver.com/ca-fe/cafes/18633550/articles/70728",
-   "company": "BCG",
-   "posted_at": "2026-11-17T11:43+09:00",
-   "deadline": "",
-   "extra": {
-    "board": "컨설팅/VC/PE 인턴 하이포",
-    "need_intern_word": false,
-    "hint": "컨설팅"
-   },
-   "uid": "아이컨 커리어:18633550-70728",
-   "category": "컨설팅",
-   "board": "컨설팅/VC/PE 인턴 하이포",
-   "closed": false,
-   "first_seen": "2026-12-09T16:11:40+09:00",
-   "also": []
-  },
-  {
-   "source": "아이컨 커리어",
-   "source_id": "18633550-70727",
-   "title": "[에스코어] 전자 D2C 고도화 프로젝트 RA모집 (#410)",
-   "url": "https://cafe.naver.com/ca-fe/cafes/18633550/articles/70727",
-   "company": "에스코어",
-   "posted_at": "2026-11-17T11:34+09:00",
-   "deadline": "",
-   "extra": {
-    "board": "컨설팅/VC/PE 인턴 하이포",
-    "need_intern_word": false,
-    "hint": "컨설팅"
-   },
-   "uid": "아이컨 커리어:18633550-70727",
-   "category": "컨설팅",
-   "board": "컨설팅/VC/PE 인턴 하이포",
-   "closed": false,
-   "first_seen": "2026-12-09T16:11:40+09:00",
-   "also": []
   }
  ],
  "archived": {
@@ -2891,6 +2721,16 @@
   "청년일경험포털:PG0031155202612180001": "2026-12-30",
   "독취사:16996348-13406323": "2026-12-31",
   "링커리어:371050": "2026-12-31",
-  "아이컨 커리어:18633550-70726": "2026-12-31"
+  "아이컨 커리어:18633550-70726": "2026-12-31",
+  "KKB:15279069-656802": "2027-01-01",
+  "링커리어:371269": "2027-01-01",
+  "링커리어:370573": "2027-01-01",
+  "KKB:15279069-654988": "2027-01-01",
+  "아이컨 커리어:18633550-70736": "2027-01-01",
+  "아이컨 커리어:18633550-70732": "2027-01-01",
+  "아이컨 커리어:18633550-70730": "2027-01-01",
+  "아이컨 커리어:18633550-70729": "2027-01-01",
+  "아이컨 커리어:18633550-70728": "2027-01-01",
+  "아이컨 커리어:18633550-70727": "2027-01-01"
  }
 }
