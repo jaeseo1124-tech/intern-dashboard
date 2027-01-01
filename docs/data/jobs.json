@@ -1443,24 +1443,6 @@
    "also": []
   },
   {
-   "source": "금융투자협회",
-   "source_id": "43189",
-   "title": "[인턴십] 컴플라이언스(체험형)",
-   "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43189",
-   "company": "카카오페이증권",
-   "posted_at": "2026-11-18",
-   "deadline": "",
-   "extra": {
-    "hint": "금융"
-   },
-   "uid": "금융투자협회:43189",
-   "category": "증권사",
-   "board": "",
-   "closed": false,
-   "first_seen": "2026-12-09T16:11:40+09:00",
-   "also": []
-  },
-  {
    "source": "한국벤처캐피탈협회",
    "source_id": "3445",
    "title": "[안다아시아벤처스] 관리 부문( 인턴 ) 채용 공고",
@@ -2493,106 +2475,6 @@
    "closed": false,
    "first_seen": "2026-12-09T16:11:40+09:00",
    "also": []
-  },
-  {
-   "source": "아이컨 커리어",
-   "source_id": "18633550-70744",
-   "title": "PwC Intern 채용 공고 (#426)",
-   "url": "https://cafe.naver.com/ca-fe/cafes/18633550/articles/70744",
-   "company": "PwC",
-   "posted_at": "2026-11-18T19:24+09:00",
-   "deadline": "",
-   "extra": {
-    "board": "컨설팅/VC/PE 인턴 하이포",
-    "need_intern_word": false,
-    "hint": "컨설팅"
-   },
-   "uid": "아이컨 커리어:18633550-70744",
-   "category": "컨설팅",
-   "board": "컨설팅/VC/PE 인턴 하이포",
-   "closed": false,
-   "first_seen": "2026-12-09T16:11:40+09:00",
-   "also": []
-  },
-  {
-   "source": "아이컨 커리어",
-   "source_id": "18633550-70743",
-   "title": "[에스코어] 글로벌 전자 닷컴 GEO 통합분석 프로젝트 RA모집 (#425)",
-   "url": "https://cafe.naver.com/ca-fe/cafes/18633550/articles/70743",
-   "company": "에스코어",
-   "posted_at": "2026-11-18T16:21+09:00",
-   "deadline": "",
-   "extra": {
-    "board": "컨설팅/VC/PE 인턴 하이포",
-    "need_intern_word": false,
-    "hint": "컨설팅"
-   },
-   "uid": "아이컨 커리어:18633550-70743",
-   "category": "컨설팅",
-   "board": "컨설팅/VC/PE 인턴 하이포",
-   "closed": false,
-   "first_seen": "2026-12-09T16:11:40+09:00",
-   "also": []
-  },
-  {
-   "source": "아이컨 커리어",
-   "source_id": "18633550-70742",
-   "title": "[PwCC] 국내 조선업체 컨설팅 RA 채용 공고 l 경남 거제시 / 교통비 지원 (기존 공고 연장) (#424)",
-   "url": "https://cafe.naver.com/ca-fe/cafes/18633550/articles/70742",
-   "company": "PwCC",
-   "posted_at": "2026-11-18T16:19+09:00",
-   "deadline": "",
-   "extra": {
-    "board": "컨설팅/VC/PE 인턴 하이포",
-    "need_intern_word": false,
-    "hint": "컨설팅"
-   },
-   "uid": "아이컨 커리어:18633550-70742",
-   "category": "컨설팅",
-   "board": "컨설팅/VC/PE 인턴 하이포",
-   "closed": false,
-   "first_seen": "2026-12-09T16:11:40+09:00",
-   "also": []
-  },
-  {
-   "source": "아이컨 커리어",
-   "source_id": "18633550-70740",
-   "title": "[데이터베이] 제일기획 디지털 마케팅 컨설턴트 (#421)",
-   "url": "https://cafe.naver.com/ca-fe/cafes/18633550/articles/70740",
-   "company": "데이터베이",
-   "posted_at": "2026-11-18T10:36+09:00",
-   "deadline": "",
-   "extra": {
-    "board": "컨설팅/VC/PE 인턴 하이포",
-    "need_intern_word": false,
-    "hint": "컨설팅"
-   },
-   "uid": "아이컨 커리어:18633550-70740",
-   "category": "컨설팅",
-   "board": "컨설팅/VC/PE 인턴 하이포",
-   "closed": false,
-   "first_seen": "2026-12-09T16:11:40+09:00",
-   "also": []
-  },
-  {
-   "source": "아이컨 커리어",
-   "source_id": "18633550-70738",
-   "title": "[인턴/RA][PwC 컨설팅] 프로젝트 Research Assistant(RA) 채용 (#420)",
-   "url": "https://cafe.naver.com/ca-fe/cafes/18633550/articles/70738",
-   "company": "PwC",
-   "posted_at": "2026-11-18T00:57+09:00",
-   "deadline": "",
-   "extra": {
-    "board": "컨설팅/VC/PE 인턴 하이포",
-    "need_intern_word": false,
-    "hint": "컨설팅"
-   },
-   "uid": "아이컨 커리어:18633550-70738",
-   "category": "컨설팅",
-   "board": "컨설팅/VC/PE 인턴 하이포",
-   "closed": false,
-   "first_seen": "2026-12-09T16:11:40+09:00",
-   "also": []
   }
  ],
  "archived": {
@@ -2731,6 +2613,12 @@
   "아이컨 커리어:18633550-70730": "2027-01-01",
   "아이컨 커리어:18633550-70729": "2027-01-01",
   "아이컨 커리어:18633550-70728": "2027-01-01",
-  "아이컨 커리어:18633550-70727": "2027-01-01"
+  "아이컨 커리어:18633550-70727": "2027-01-01",
+  "금융투자협회:43189": "2027-01-02",
+  "아이컨 커리어:18633550-70744": "2027-01-02",
+  "아이컨 커리어:18633550-70743": "2027-01-02",
+  "아이컨 커리어:18633550-70742": "2027-01-02",
+  "아이컨 커리어:18633550-70740": "2027-01-02",
+  "아이컨 커리어:18633550-70738": "2027-01-02"
  }
 }
